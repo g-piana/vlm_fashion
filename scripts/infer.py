@@ -12,12 +12,15 @@ Usage:
     # Single image, look/runway
     python scripts/infer.py --image runway.jpg --category look
 
-    # Batch with a manifest CSV (image_path, category_config, image_type)
+    # Batch with a manifest CSV (image_path, category_config, image_type[, gender])
     python scripts/infer.py --manifest data/raw/batch_manifest.csv
 
     # Batch directory (defaults to "shoes" category)
     python scripts/infer.py --images-dir data/raw/images --category shoes_women
 
+    # Genderless RTW config: the gender is metadata (never in the prompt), recorded in the output
+    python scripts/infer.py --images-dir data/raw/images/rtw-jackets_batch01_women \
+        --category rtw-jackets --gender women
     # With fine-tuned adapter
     python scripts/infer.py --image shoe.jpg --category shoes_women \
         --adapter models/qwen3vl/final
@@ -135,6 +138,7 @@ def load_manifest(path: Path) -> list[dict]:
                 "image_path": Path(row["image_path"]),
                 "category": row.get("category_config", "shoes"),
                 "image_type": row.get("image_type", "product"),
+                "gender": row.get("gender") or None,
             })
     return items
 
@@ -151,6 +155,9 @@ def main():
                         help="Category config to use (ignored with --manifest)")
     parser.add_argument("--image-type", type=str, default="product",
                         choices=["product", "look"])
+    parser.add_argument("--gender", type=str, default=None, choices=["women", "men"],
+                        help="gender metadata written to each result (genderless configs need it; "
+                             "a manifest `gender` column wins)")
     parser.add_argument("--adapter", type=str, default=None)
     parser.add_argument("--output", type=Path, default=Path("outputs/results.json"))
     parser.add_argument("--extensions", nargs="+",
@@ -187,6 +194,9 @@ def main():
             result["image"] = str(item["image_path"])
             result["category_config"] = item["category"]
             result["image_type"] = item["image_type"]
+            gender = item.get("gender") or args.gender
+            if gender:
+                result["gender"] = gender
             results.append(result)
         except Exception as e:
             log.error("Failed on %s: %s", item["image_path"], e)

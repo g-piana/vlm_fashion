@@ -79,6 +79,11 @@ class ConfigSpec:
                 "values": self._values_of(attrs, attr),
             }
         self.allowed_keys = set(CORE_KEYS) | set(self.attrs)
+        # genderless configs (rtw-*): labels carry `gender`; some subcategories exist for one gender only
+        self.genderless: bool = bool(config.get("genderless"))
+        self.gender_subs: dict[str, set[str]] = {
+            g: {str(x) for x in (subs or [])} for g, subs in (config.get("gender_subcategories") or {}).items()
+        }
 
         # value -> attributes whose vocabulary contains it. Attributes that share one
         # vocabulary (material / secondary_materials, primary_color / secondary_colors)
@@ -134,6 +139,20 @@ def find_duplicate_subcategories(taxonomy: dict[str, list[str]]) -> dict[str, li
 # ── Validation ───────────────────────────────────────────────────────────
 
 Issue = tuple[str, str]  # (level, message)
+
+
+def validate_gender(spec: ConfigSpec, sample: dict) -> list[Issue]:
+    """Genderless configs: the label must say which gender it is, and the subcategory must exist for it."""
+    if not spec.genderless:
+        return []
+    gender = sample.get("gender")
+    if gender not in spec.gender_subs:
+        return [("error", f"gender {gender!r} missing or invalid (expected one of {sorted(spec.gender_subs)})")]
+    tags = sample.get("tags")
+    sub = tags.get("subcategory") if isinstance(tags, dict) else None
+    if sub and sub not in spec.gender_subs[gender]:
+        return [("error", f"subcategory {sub!r} does not exist for {gender}")]
+    return []
 
 
 def validate_tags(spec: ConfigSpec, tags) -> list[Issue]:
@@ -404,7 +423,7 @@ def validate_samples(samples: list[dict], strict: bool = False) -> bool:
             total_err += 1
             continue
 
-        issues = validate_tags(spec, tags)
+        issues = validate_tags(spec, tags) + validate_gender(spec, s)
         if not issues:
             continue
         has_err = any(level == "error" for level, _ in issues)

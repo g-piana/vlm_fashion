@@ -95,6 +95,39 @@ def build_config(
     return config
 
 
+def build_genderless_config(name: str, spec: dict, taxonomy: dict) -> dict:
+    """One config per category for both genders (configs/genderless_configs.yaml).
+
+    The taxonomy holds the base category (e.g. `jackets`) with the union of the men's and
+    women's subcategories; `gender_subcategories` records which gender has which, so the
+    label check and the app export can reject a gender-only subcategory on the wrong gender.
+    """
+    macro, base = spec["macrocategory"], spec["category"]
+    union: list[str] = []
+    by_gender: dict[str, list[str]] = {}
+    for gender, gender_data in taxonomy.items():
+        macro_data = (gender_data.get("macrocategories") or {}).get(macro) or {}
+        tree = extract_taxonomy_tree(macro_data)
+        subs = tree.get(f"{base}-{gender}")
+        if subs is None:
+            continue
+        by_gender[gender] = subs
+        union += [s for s in subs if s not in union]
+    if not by_gender:
+        raise SystemExit(f"{name}: no category '{base}-<gender>' under {macro} in the taxonomy")
+    return {
+        "# Auto-generated from category_hierarchy.yaml + configs/genderless_configs.yaml — do not edit manually.": None,
+        "# Re-generate with: python scripts/generate_category_configs.py": None,
+        "inherits": "_base",
+        "genderless": True,
+        "macrocategory": macro,
+        "attribute_template": spec["attribute_template"],
+        "guideline": spec["guideline"],
+        "taxonomy": {base: union},
+        "gender_subcategories": by_gender,
+    }
+
+
 def write_config(config: dict, path: Path) -> None:
     """Write config to YAML, handling the comment pseudo-keys."""
     lines = []
@@ -128,6 +161,11 @@ def main():
     parser.add_argument(
         "--output-dir", type=Path,
         default=Path("configs/categories/generated"),
+    )
+    parser.add_argument(
+        "--genderless", type=Path,
+        default=Path("configs/genderless_configs.yaml"),
+        help="genderless per-category configs to generate (RTW)",
     )
     args = parser.parse_args()
 
@@ -166,6 +204,20 @@ def main():
                 "Generated %-30s  %2d categories, %3d subcategories",
                 config_name, n_cats, n_subcats,
             )
+
+    # Genderless per-category configs (RTW): one bucket for men and women
+    if args.genderless.exists():
+        with open(args.genderless, encoding="utf-8") as f:
+            genderless = yaml.safe_load(f) or {}
+        for name, spec in genderless.items():
+            config = build_genderless_config(name, spec, taxonomy)
+            only = {g: [s for s in subs if any(s not in o for gg, o in config["gender_subcategories"].items() if gg != g)]
+                    for g, subs in config["gender_subcategories"].items()}
+            write_config(config, args.output_dir / f"{name}.yaml")
+            generated.append(name)
+            base = spec["category"]
+            log.info("Generated %-30s  genderless, %3d subcategories%s", name, len(config["taxonomy"][base]),
+                     "".join(f", {g}-only: {v}" for g, v in only.items() if v))
 
     # Generate a look config that includes all macrocategories
     look_config = {

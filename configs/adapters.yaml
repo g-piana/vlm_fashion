@@ -10,5 +10,7 @@ shoes_bags:
   taxonomy_fingerprint: "17d87825c47e"
   scores: {subcategory_acc: 0.832, macro_f1: 0.811, shoes_acc: "~0.90", bags_acc: "~0.78"}
 rtw:
-  configs: ["ready-to-wear_*"]
+  configs: ["rtw-*"]                 # genderless per-category configs (configs/genderless_configs.yaml)
   version: null
+  manifest: configs/dataset_manifest_rtw.yaml
+  model_config: configs/model_rtw.yaml

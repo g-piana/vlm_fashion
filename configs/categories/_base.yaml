@@ -39,6 +39,11 @@ attributes:
 
   embellishments:
     type: list
+    # app names renamed 2026-12-03 to stay unique across tag lists; this vocabulary (frozen
+    # shoes+bags adapter) keeps the old words, rtw-* templates use the new ones directly
+    app:
+      field: embellishments
+      rename: {button: decorative-button, buckle: decorative-buckle, lace: lace-trim}
     values:
       [bead, bow, button, charm, crystal, feather, flower, fringe, fur, gemstone,
        logo, mesh-insert, mirror, patch, pearl, pom-pom, ribbon, rope, sequin,

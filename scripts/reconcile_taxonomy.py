@@ -44,7 +44,7 @@ DEFAULT_FIELDS = {
 # suggestion hints only (the decision is yours)
 HINTS = {"hardware_color": "{v}-hardware"}
 # attribute template file -> app macrocategory slug
-TEMPLATE_MACRO = {"ready_to_wear": "ready-to-wear"}
+TEMPLATE_MACRO = {"ready_to_wear": "ready-to-wear", "rtw_jackets": "ready-to-wear"}
 
 
 def load_yaml(path: Path) -> dict:

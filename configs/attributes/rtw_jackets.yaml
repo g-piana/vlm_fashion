@@ -1,0 +1,46 @@
+# Jacket-specific attributes (RTW, genderless) - loaded on top of _base.yaml for the rtw-jackets config.
+# Drafted 2026-12-03 from Grazia Venneri's RTW Model Details v2 and Finish v3 lists
+# (design doc "Jackets (RTW) - VLM tag design v1"). Every value is the app tag name: no rename needed.
+# Keys defined here override the same keys in _base.yaml for this config only (embellishments).
+# New app tags (approved 2026-12-03, must exist in macro_modeldetails[ready-to-wear] before export):
+#   snap-front, quilted (RTW entry), rib-knit-trim, storm-flap.
+
+closure:
+  type: enum
+  values: [single-breasted, double-breasted, zip-front, snap-front, none]
+  app: {field: mod_details, skip: [none]}
+
+collar:
+  type: enum
+  values: [notched-collar, peak-lapel, shawl-collar, mandarin-collar, collar, high-neck, collarless]
+  app: {field: mod_details}
+
+sleeve_length:
+  type: enum
+  values: [long-sleeve, three-quarter-sleeve, short-sleeve, sleeveless]
+  app: {field: mod_details}
+
+model_details:
+  type: list
+  values: [cropped, fitted, oversized, asymmetric, belted, drawstring,
+           one-button, two-button, three-button, hooded, epaulette, contrast-stitching,
+           quilted, rib-knit-trim, storm-flap,
+           cargo-pocket, chest-pocket, flap-pocket, kangaroo-pocket, patch-pocket, welt-pocket]
+  app: {field: mod_details}
+
+finishing:
+  type: list
+  values: [boucle, canvas, corduroy, denim, fleece, jacquard, knit, satin, tweed, velvet,
+           coated, croc-effect, crinkled, embossed, grained, metallic, patent, printed, python-effect]
+  app: {field: finishing}
+
+# Same list as _base.yaml with three app renames applied (button, buckle, lace).
+embellishments:
+  type: list
+  values:
+    [bead, bow, decorative-button, charm, crystal, feather, flower, fringe, fur, gemstone,
+     logo, mesh-insert, mirror, patch, pearl, pom-pom, ribbon, rope, sequin,
+     tassel, trim, web, decorative-buckle, chain, eyelet, horsebit, stud, embroidery,
+     lace-trim, bird-element, butterfly-element, crown-element, dragon-element,
+     heart-element, leaf-element, leopard-element, moon-element, skull-element,
+     snake-element, star-element, tiger-element]

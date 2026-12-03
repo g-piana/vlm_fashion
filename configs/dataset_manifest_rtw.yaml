@@ -1,0 +1,22 @@
+# Dataset manifest — RTW adapter (genderless per-category configs: rtw-jackets, ...).
+# Label files: data/raw/labels/rtw-<category>_batchNN.json, every record with `gender` (women|men).
+# Men's and women's images of one category may share a batch: the config is genderless.
+# Add a batch here only after review + copy into data/raw/labels (runbook section 4).
+
+batches: []
+  # - name: rtw-jackets_batch01
+  #   labels: data/raw/labels/rtw-jackets_batch01.json
+  #   images_dir: data/raw/images/rtw-jackets_batch01
+
+splits:
+  val_ratio: 0.10
+  test_ratio: 0.05
+  seed: 42
+  test_per_subcategory: 4      # per (config, subcategory): both genders together
+
+# Shared with the shoes+bags adapter: test images are frozen per image, whatever the manifest.
+# Never run prepare_dataset --resplit with this manifest: it would rebuild the registry from RTW images only.
+split_registry: configs/split_registry.json
+
+# Separate output dir: never overwrite the shoes+bags splits
+output_dir: data/splits_rtw

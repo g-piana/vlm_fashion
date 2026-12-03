@@ -78,6 +78,10 @@ embellishments:
   leopard-element: "Sculpted or applied leopard motif (e.g. a leopard-head clasp). A leopard print is pattern."
   snake-element: "Sculpted or applied snake motif (e.g. a snake-shaped ring or clasp). A snake print is pattern."
   tiger-element: "Sculpted or applied tiger motif (e.g. a tiger-head clasp). Wins over charm, stud and chain. A tiger print is pattern."
+  # --- renamed app tags (2026-12-03): RTW configs use these names; shoes/bags keep button, buckle, lace ---
+  decorative-button: "Decorative button, not a functional closure."
+  decorative-buckle: "Ornamental buckle that is part of the design (oversized, several in a row), not an ordinary fastening."
+  lace-trim: "Lace trim, or lace panels inserted into another material. A garment made entirely of lace is the finishing lace."
 
 model_details:
   quilted: Padded surface stitched in a diamond or grid pattern (a construction detail, not a finishing).
@@ -90,6 +94,27 @@ model_details:
   ankle-strap: Strap around the ankle, above the heel bone, fastened by buckle, button or hook. A strap cupping the back of the heel is a heel strap (slingback), not tagged. Not an instep strap; not used on boots.
   ankle-wrap: Long straps, ribbons or laces wound around the ankle or lower leg and tied, more than one turn.
   cap-toe: Separate panel covering the toe, set off by a seam or a contrasting colour or material. A toe that only differs in finish, with no seam, is not a cap-toe.
+  # --- jackets (2026-12-03); quilted keeps the definition above ---
+  cropped: "Hem ends above the natural waist."
+  fitted: "Close to the body, shaped by darts or seams."
+  oversized: "Deliberately enlarged proportions, dropped shoulders."
+  asymmetric: "Closure line, hem or neckline not mirrored left and right (e.g. a diagonal zip)."
+  belted: "Waist marked by a belt, self-belt or tie."
+  drawstring: "Cord threaded through a channel to gather the waist, hem or hood."
+  one-button: "Single-breasted blazer closing with one button."
+  two-button: "Single-breasted blazer closing with two buttons."
+  three-button: "Single-breasted blazer closing with three buttons."
+  hooded: "Attached hood, fixed or detachable."
+  epaulette: "Strap on the shoulder fastened with a button."
+  contrast-stitching: "Visible stitching in a colour contrasting with the fabric."
+  rib-knit-trim: "Stretchy ribbed knit band at the collar, cuffs or hem."
+  storm-flap: "Fabric flap covering the front zip, closed with buttons or snaps."
+  cargo-pocket: "Large bellowed patch pocket with a flap, on the chest, hip, thigh or sleeve."
+  chest-pocket: "Small pocket on the chest; can go with any other pocket type."
+  flap-pocket: "Flat pocket covered by a flap (not bellowed)."
+  kangaroo-pocket: "Single front pouch pocket open on both sides."
+  patch-pocket: "Flat pocket sewn on the outside with no flap."
+  welt-pocket: "Slit pocket finished with a narrow welt."
   
 toe_shape:
   apron-toe: Seam or panel across the vamp forming a raised apron over the toe (moccasin-style).
@@ -122,6 +147,12 @@ closure:
   wrap: Front panels overlap across the body and are held by a tie, belt or inner button (wrap dress, wrap coat).
   toggle: Wooden, horn or metal toggles passed through loops (duffle coat).
   pull-on: No fastening; pulled over the head or up at the waist (knitwear, T-shirts, elastic-waist trousers).
+  # --- jackets (2026-12-03) ---
+  single-breasted: "Front closing with a single row of buttons."
+  double-breasted: "Overlapping front with two parallel rows of buttons."
+  zip-front: "Full front zip opening, centred or off-centre (an off-centre zip also gets asymmetric)."
+  snap-front: "Full front opening closed with snap buttons."
+  none: "No full front opening (pullover) or an open front with no fastening."
   # --- bags ---
   zip-closure: Zip along the top opening or around the body (zip-around). A zip only on an external pocket does not count.
   front-flap: Flap or tab folding over the front, held by a hidden magnet or snap or by decorative hardware (logo plaque, medallion). Add a second closure only when a distinct mechanism is clearly visible.
@@ -134,6 +165,24 @@ closure:
   hook-closure: Metal hook, clip or sliding clasp that catches a ring, loop or bar, or a rigid ring or clamp clipped over the top edge to hold the opening shut.
   buckle-closure: Functional buckle on a strap fastening the flap or opening; a decorative buckle is an embellishment.
   open-top: No visible fastening and no flap; the opening stays open or closes only with an interior magnet or hook that cannot be seen.
+
+collar:
+  # --- jackets (2026-12-03) ---
+  notched-collar: "Lapel with a V-shaped notch where collar meets lapel."
+  peak-lapel: "Lapel whose points turn up towards the shoulders."
+  shawl-collar: "Rounded, continuous lapel with no notch."
+  mandarin-collar: "Short stand-up collar with no fold (stand collar)."
+  collar: "Shirt-style collar that folds over, with points."
+  high-neck: "Neck rising up the neck, including funnel necks."
+  collarless: "Neckline with no collar or lapel."
+
+sleeve_length:
+  # --- jackets (2026-12-03) ---
+  long-sleeve: "Sleeve to the wrist."
+  three-quarter-sleeve: "Sleeve ending between elbow and wrist."
+  short-sleeve: "Sleeve ending above the elbow."
+  sleeveless: "No sleeves."
+
 material:
   python: Real python skin. Leather embossed or printed to imitate python is leather with the finishing python-effect.
 

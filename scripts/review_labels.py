@@ -574,6 +574,7 @@ function exportLabels() {{
       image: d.image.split('/').pop(),
       category_config: d.category_config || CATEGORY,
       image_type: d.image_type || 'product',
+      ...(d.gender ? {{ gender: d.gender }} : {{}}),
       description: d.description,
       tags: d.tags,
     }}));

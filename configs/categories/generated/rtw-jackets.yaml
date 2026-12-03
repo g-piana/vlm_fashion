@@ -1,0 +1,55 @@
+# Auto-generated from category_hierarchy.yaml + configs/genderless_configs.yaml — do not edit manually.
+# Re-generate with: python scripts/generate_category_configs.py
+
+inherits: _base
+genderless: true
+macrocategory: ready-to-wear
+attribute_template: rtw_jackets
+guideline: jackets
+taxonomy:
+  jackets:
+  - anorak
+  - baseball
+  - biker
+  - blazer
+  - bolero
+  - bomber
+  - down
+  - field jacket
+  - fur jacket
+  - lumber
+  - parka
+  - windbreaker
+  - work jacket
+  - other jacket
+gender_subcategories:
+  men:
+  - anorak
+  - baseball
+  - biker
+  - blazer
+  - bolero
+  - bomber
+  - down
+  - field jacket
+  - fur jacket
+  - lumber
+  - parka
+  - windbreaker
+  - work jacket
+  - other jacket
+  women:
+  - anorak
+  - baseball
+  - biker
+  - blazer
+  - bolero
+  - bomber
+  - down
+  - field jacket
+  - fur jacket
+  - lumber
+  - parka
+  - windbreaker
+  - work jacket
+  - other jacket

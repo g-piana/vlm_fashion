@@ -7,6 +7,8 @@ Files:
   configs/categories/_base.yaml             — shared attributes (color, material, ...)
   configs/attributes/<macrocat>.yaml        — macrocategory-specific attributes
   configs/categories/generated/<name>.yaml  — taxonomy (auto-generated from hierarchy)
+  configs/guidelines/<macrocat or guideline>.yaml — decision order + subcategory markers
+  Genderless configs (`genderless: true`, e.g. rtw-jackets) print no gender line.
 
 Usage:
     from category_config import build_system_prompt, list_configs
@@ -97,7 +99,8 @@ def load_category_config(name: str) -> dict:
 
     macrocat = config.get("macrocategory")
     if macrocat and not config.get("includes_all_generated"):
-        guidelines = load_guidelines(macrocat)
+        # a config may name its own guideline file (genderless RTW configs: guidelines/<category>.yaml)
+        guidelines = load_guidelines(config.get("guideline") or macrocat)
         if guidelines:
             result["guidelines"] = guidelines
 
@@ -151,7 +154,10 @@ def build_system_prompt(
     templates = config.get("prompt_templates", {})
     template = templates.get(image_type, templates.get("product", ""))
 
+    genderless = bool(config.get("genderless"))
     gender = gender or config.get("gender", "unknown")
+    # genderless configs: no gender line, so the model never learns gender shortcuts
+    gender_line = "" if genderless else f"Gender context: {gender}\n"
     macrocat = config.get("macrocategory", "unknown")
 
     taxonomy_str = _format_taxonomy(config.get("taxonomy", {}))
@@ -159,7 +165,7 @@ def build_system_prompt(
 
     g_str = _format_guidelines(config.get("taxonomy", {}), config.get("guidelines", {}))
     
-    order_str = _format_decision_order(config.get("guidelines", {}), gender)
+    order_str = _format_decision_order(config.get("guidelines", {}), None if genderless else gender)
     order_block = f"\n\nDecision order (apply before the subcategory guidelines):\n{order_str}" if order_str else ""
     
     guidelines_block = (
@@ -171,8 +177,7 @@ def build_system_prompt(
 
     prompt = f"""{template}
 
-Gender context: {gender}
-Macrocategory: {macrocat}
+{gender_line}Macrocategory: {macrocat}
 
 You MUST classify this item using EXACTLY one category and one subcategory
 from the taxonomy below. Output the exact names as shown.
@@ -185,9 +190,10 @@ Additional attributes (use controlled vocabulary):
 
     return prompt.strip()
 
-def _format_decision_order(guidelines: dict, gender: str) -> str:
+def _format_decision_order(guidelines: dict, gender: str | None) -> str:
     """Optional `_decision_order_<gender>` (or `_decision_order`) block from the guidelines file."""
-    text = (guidelines or {}).get(f"_decision_order_{gender}") or (guidelines or {}).get("_decision_order")
+    text = ((guidelines or {}).get(f"_decision_order_{gender}") if gender else None) \
+        or (guidelines or {}).get("_decision_order")
     if not text:
         return ""
     return "\n".join(f"    {line}" if line.strip() else "" for line in str(text).strip().splitlines())

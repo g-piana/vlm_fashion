@@ -108,12 +108,13 @@ def write_test_files(test_samples: list[dict], output_dir: Path) -> None:
     output_dir.mkdir(parents=True, exist_ok=True)
     with open(output_dir / "test_manifest.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["image_path", "category_config", "image_type"])
+        w.writerow(["image_path", "category_config", "image_type", "gender"])
         for s in test_samples:
-            w.writerow([s["_abs_image_path"], s.get("category_config", "shoes_women"), s.get("image_type", "product")])
+            w.writerow([s["_abs_image_path"], s.get("category_config", "shoes_women"), s.get("image_type", "product"),
+                        s.get("gender") or ""])
     labels = [{"image": s["image"], "category_config": s.get("category_config", "shoes_women"),
                "image_type": s.get("image_type", "product"), "description": s.get("description", ""),
-               "tags": s.get("tags")} for s in test_samples]
+               "tags": s.get("tags"), **({"gender": s["gender"]} if s.get("gender") else {})} for s in test_samples]
     (output_dir / "test_labels.json").write_text(json.dumps(labels, indent=1, ensure_ascii=False), encoding="utf-8")
     log.info("Wrote %s and %s (%d test images)", output_dir / "test_manifest.csv",
              output_dir / "test_labels.json", len(test_samples))

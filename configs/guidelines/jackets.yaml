@@ -1,0 +1,51 @@
+# Decisive visual markers per jacket subcategory (RTW, genderless), drafted 2026-12-03 from
+# Grazia Venneri's "Jackets Taxonomy v11" and the design doc "Jackets (RTW) - VLM tag design v1".
+# Loaded for configs that declare `guideline: jackets` (rtw-jackets). Keys are subcategory names
+# exactly as in category_hierarchy.yaml; keys starting with "_" are prompt blocks.
+# `_decision_order` has no gender suffix: the RTW prompt has no gender.
+# Editing this file changes the prompt: re-run prepare_dataset.py and retrain afterwards.
+# NOTE: comments are NOT printed in the prompt. Rules the model must know go in the blocks below.
+# Shared rules used below:
+#   Judge the garment's construction, not the styling (worn open, belted, sleeves rolled up).
+#   LENGTH is read on the garment's own hem: above or at the natural waist / at the hip / below the hip.
+#   RIB-KNIT = stretchy ribbed knit band (rib-knit-trim in model_details).
+
+_decision_order: |-
+  Decide the subcategory by checking these questions IN ORDER; the first one that applies decides.
+  Judge the jacket's construction, not how it is styled (worn open, belted, sleeves rolled up).
+  1. Fur, faux fur or shearling pile covers the whole outer surface = fur jacket. Fur only on the collar,
+     cuffs or hood trim does not count.
+  2. Visible baffle quilting (puffed horizontal or vertical channels) across the body = down, at any length.
+  3. No full front opening, put on over the head (at most a short zip or placket at the neck) = anorak.
+  4. Ends above or at the natural waist (extremely cropped) = bolero, open or buttoned.
+  5. Tailored jacket with lapels (notched, peak or shawl) and a buttoned front = blazer.
+  6. Ends clearly below the hip and has a hood or a storm flap over the zip = parka.
+  7. Rib-knit cuffs AND a rib-knit hem band: snap front with sleeves in a different colour or material
+     from the body = baseball; otherwise = bomber.
+  8. Diagonal asymmetric zip, or a centre zip with a stand collar fastened by a strap or buckle, in leather
+     or heavy waxed canvas = biker.
+  9. Ends at the hip, with bellows (cargo) pockets, a drawstring at the waist or hem, and buttoned or tab
+     cuffs (not rib-knit) = field jacket.
+  10. Thin, flat, unpadded shell (nylon or polyester type) with a full front opening = windbreaker.
+  11. Shirt-cut jacket with a shirt collar and button front: high-contrast check flannel = lumber;
+      solid canvas, twill or denim, usually with large patch pockets = work jacket.
+  12. Otherwise = other jacket.
+  Tagging notes for jackets: buttons, snaps and zips that close the jacket are closure, never the
+  embellishment decorative-button. A fur-trimmed hood or collar is the embellishment fur. Chenille letters
+  or numbers are patch; metal studs are stud. Decorative zips on pockets, cuffs or shoulders get no tag.
+  one-button, two-button and three-button are used only for single-breasted blazers.
+
+anorak: "Pullover: no full front opening, only a short zip or placket at the neck; often a fixed hood, kangaroo pocket and drawcords."
+baseball: "Short rib-knit collar, cuffs and hem, snap-button front, sleeves contrasting with the body; often chenille letters."
+biker: "Short, fitted motorcycle jacket: asymmetric zip, or a centre zip with a strap-and-buckle stand collar; leather or waxed canvas, metal hardware."
+blazer: "Tailored jacket with lapels, structured shoulders and a buttoned front, single- or double-breasted, hip length."
+bolero: "Extremely cropped, ending above or at the waist: open front with no closure, or a fitted spencer buttoned up to a stand collar."
+bomber: "Short jacket with rib-knit cuffs and hem band, centre zip or buttons, no bellows pockets and no waist drawcord; a hood is allowed."
+down: "Puffy padded jacket with visible baffle quilting; any length. Padding without baffles is not down."
+field jacket: "Military-style hip-length jacket: bellows pockets (two or four), drawstring at waist or hem, buttoned or tab cuffs; hood optional."
+fur jacket: "Fur, faux fur or shearling pile over the entire garment, not only on the trim."
+lumber: "Heavy shirt-cut jacket in high-contrast check flannel (buffalo check, tartan), shirt collar, button front."
+parka: "Long jacket ending below the hip, with a hood and a storm flap or covered zip; often a fur-trimmed hood and bellows pockets."
+windbreaker: "Light, flat, unpadded shell with a full front zip or buttons; no rib-knit hem band; hood optional."
+work jacket: "Straight shirt-cut work jacket in solid canvas, twill or denim, point collar, button front, large patch pockets; includes trucker styles."
+other jacket: "Any jacket that matches none of the rules above, e.g. a collarless boucle jacket or a cape-like jacket."

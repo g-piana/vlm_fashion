@@ -29,7 +29,8 @@ Meta YAML:
       year: "2019"
       published: false        # default false: check in the app, then publish
       gender: women           # optional ASSERTIONS: must match the category config, never override it
-      macrocategory: bags
+      macrocategory: bags     # (genderless rtw-* configs: gender comes from each label's `gender`;
+                              #  here it only fills labels that have none)
     per_image_csv: path.csv   # optional: key column `slug` (item slug) or `image` (file name)
                               # + whitelisted columns; overrides defaults. List values comma-separated.
 """
@@ -141,27 +142,36 @@ class Bridge:
     def row(self, item: dict, cfg_name: str, meta: dict, images_dir: Path, auto_title: bool) -> tuple[dict, list[str]]:
         errs: list[str] = []
         cfg = self.cfg(cfg_name)
-        gender, macro = cfg.get("gender"), cfg.get("macrocategory")
+        genderless = bool(cfg.get("genderless"))
+        macro = cfg.get("macrocategory")
+        # genderless configs (rtw-*): gender is label metadata (meta default only fills a missing one)
+        gender = cfg.get("gender") or (str(item.get("gender") or meta.get("gender") or "").strip().lower() or None
+                                       if genderless else None)
         tags = item.get("tags")
         image = Path(str(item.get("image", ""))).name
         stem = Path(image).stem
         row: dict = {"name": stem, "slug": slug(stem), "gender": gender, "macrocategory": macro}
+        if genderless and gender not in ("women", "men"):
+            errs.append(f"genderless config {cfg_name!r}: label gender {gender!r} must be women or men")
+            return row, errs
 
         # taxonomy: category slug + subcategory SLUG resolved through the app tree
+        # (the app stores gendered categories: genderless `jackets` + women -> `jackets-women`)
         tree = self.tree(gender, macro)
         cat, sub = tags.get("category"), tags.get("subcategory")
-        if cat not in tree:
-            errs.append(f"category {cat!r} not in app for {gender}/{macro}")
+        app_cat = f"{cat}-{gender}" if genderless and cat else cat
+        if app_cat not in tree:
+            errs.append(f"category {app_cat!r} not in app for {gender}/{macro}")
         else:
-            row["category"] = cat
-            subs = {e.name: e.slug for e in tree[cat]}
+            row["category"] = app_cat
+            subs = {e.name: e.slug for e in tree[app_cat]}
             if subs:
                 if sub in subs:
                     row["subcategory"] = subs[sub]
                 else:
-                    errs.append(f"subcategory {sub!r} not under {cat!r} in app")
+                    errs.append(f"subcategory {sub!r} not under {app_cat!r} in app")
             elif sub:
-                errs.append(f"category {cat!r} has no subcategories in app, got {sub!r}")
+                errs.append(f"category {app_cat!r} has no subcategories in app, got {sub!r}")
 
         # attributes -> importer columns, via the same mapping the reconciliation used
         cols: dict[str, list[str]] = {}
@@ -279,7 +289,8 @@ def main() -> int:
             continue
         rows.append(row)
         samples.append({"image": image, "category_config": cfg_name, "image_type": it.get("image_type", "product"),
-                        "description": row["description"], "tags": it["tags"], "_batch": a.input.stem})
+                        "description": row["description"], "tags": it["tags"], "_batch": a.input.stem,
+                        **({"gender": row["gender"]} if row.get("gender") else {})})
 
     # training gate on everything that passed the app gate
     if samples and not validate_samples(samples, strict=not a.allow_warnings):
