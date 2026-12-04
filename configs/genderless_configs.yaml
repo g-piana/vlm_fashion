@@ -1,6 +1,7 @@
 # Genderless category configs (decided 2026-12-03, design doc "Jackets (RTW) - VLM tag design v1").
-# One config per category, men's and women's images in one bucket. The prompt has no gender;
-# every label carries a `gender` field and export_for_app.py builds the app slug <category>-<gender>.
+# One config per category, men's and women's images in one bucket. The prompt has no gender and
+# training labels need none; at export, gender comes from the client metadata (meta file, or a
+# per-label `gender`) and export_for_app.py builds the app slug <category>-<gender>.
 # generate_category_configs.py writes configs/categories/generated/<config name>.yaml from each entry:
 #   macrocategory       app macrocategory slug
 #   category            app category slug WITHOUT the -<gender> suffix (also the name the model outputs)

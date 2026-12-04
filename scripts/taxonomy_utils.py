@@ -142,12 +142,15 @@ Issue = tuple[str, str]  # (level, message)
 
 
 def validate_gender(spec: ConfigSpec, sample: dict) -> list[Issue]:
-    """Genderless configs: the label must say which gender it is, and the subcategory must exist for it."""
+    """Genderless configs: gender is optional (training images need none; export takes it from the
+    client metadata). When a label does carry one, it must be valid and the subcategory must exist for it."""
     if not spec.genderless:
         return []
     gender = sample.get("gender")
+    if gender is None:
+        return []
     if gender not in spec.gender_subs:
-        return [("error", f"gender {gender!r} missing or invalid (expected one of {sorted(spec.gender_subs)})")]
+        return [("error", f"gender {gender!r} invalid (expected one of {sorted(spec.gender_subs)})")]
     tags = sample.get("tags")
     sub = tags.get("subcategory") if isinstance(tags, dict) else None
     if sub and sub not in spec.gender_subs[gender]:

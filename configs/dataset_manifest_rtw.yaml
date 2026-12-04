@@ -1,6 +1,6 @@
 # Dataset manifest — RTW adapter (genderless per-category configs: rtw-jackets, ...).
-# Label files: data/raw/labels/rtw-<category>_batchNN.json, every record with `gender` (women|men).
-# Men's and women's images of one category may share a batch: the config is genderless.
+# Label files: data/raw/labels/rtw-<category>_batchNN.json. Genderless: one batch per category,
+# men's and women's images together; labels need no `gender` (optional, checked only if present).
 # Add a batch here only after review + copy into data/raw/labels (runbook section 4).
 
 batches: []
