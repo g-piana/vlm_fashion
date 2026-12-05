@@ -7,7 +7,7 @@
 
 closure:
   type: enum
-  values: [single-breasted, double-breasted, zip-front, snap-front, none]
+  values: [single-breasted, double-breasted, zip-front, half-zip, snap-front, none]
   app: {field: mod_details, skip: [none]}
 
 collar:

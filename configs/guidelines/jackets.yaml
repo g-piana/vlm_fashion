@@ -16,8 +16,8 @@ _decision_order: |-
   1. Fur, faux fur or shearling pile covers the whole outer surface = fur jacket. Fur only on the collar,
      cuffs or hood trim does not count.
   2. Visible baffle quilting (puffed horizontal or vertical channels) across the body = down, at any length.
-  3. The front never opens down to the hem: put on over the head, with at most a zip or placket from the
-     neck that stops at the chest (the lower front is one closed panel, often with a pouch pocket) = anorak.
+  3. The lower front, from the waist down, is one closed panel with no zip or buttons (often a pouch
+     pocket across it); any zip or placket stops at the chest = anorak.
   4. Ends above or at the natural waist (extremely cropped) = bolero, open or buttoned.
   5. Tailored jacket with lapels (notched, peak or shawl) and a buttoned front = blazer.
   6. Ends clearly below the hip and has a hood or a storm flap over the zip = parka.
@@ -35,8 +35,12 @@ _decision_order: |-
   embellishment decorative-button. A fur-trimmed hood or collar is the embellishment fur. Chenille letters
   or numbers are patch; metal studs are stud. Decorative zips on pockets, cuffs or shoulders get no tag.
   one-button, two-button and three-button are used only for single-breasted blazers.
-
-anorak: "Pullover: the front opens only from the neck to the chest (half zip or placket), never down to the hem; lower front is a closed panel, often with a kangaroo pocket; usually a fixed hood and drawcords."
+  Material and finishing come only from what is visible: matte fabric with a visible weave and soft wrinkles
+  = cotton; smooth fabric with a slight sheen and crisp creases = nylon (also for polyester-like shells);
+  if unsure, leave material empty. canvas only for heavy fabric with a coarse visible weave. coated only for
+  a visibly glossy, rubbery or waxed surface, never for water resistance alone.
+  
+anorak: "Pullover: the lower front is a closed panel, often with a kangaroo pocket or cargo pockets; a half zip or short placket at the top is normal (closure half-zip); usually a fixed hood and drawcords."
 baseball: "Short rib-knit collar, cuffs and hem, snap-button front, sleeves contrasting with the body; often chenille letters."
 biker: "Short, fitted motorcycle jacket: asymmetric zip, or a centre zip with a strap-and-buckle stand collar; leather or waxed canvas, metal hardware."
 blazer: "Tailored jacket with lapels, structured shoulders and a buttoned front, single- or double-breasted, hip length."

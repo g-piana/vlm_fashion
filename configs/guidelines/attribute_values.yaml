@@ -100,21 +100,21 @@ model_details:
   oversized: "Deliberately enlarged proportions, dropped shoulders."
   asymmetric: "Closure line, hem or neckline not mirrored left and right (e.g. a diagonal zip)."
   belted: "Waist marked by a belt, self-belt or tie."
-  drawstring: "Cord threaded through a channel to gather the waist, hem or hood."
   one-button: "Single-breasted blazer closing with one button."
   two-button: "Single-breasted blazer closing with two buttons."
   three-button: "Single-breasted blazer closing with three buttons."
   hooded: "Attached hood, fixed or detachable."
   epaulette: "Strap on the shoulder fastened with a button."
   contrast-stitching: "Visible stitching in a colour contrasting with the fabric."
-  rib-knit-trim: "Stretchy ribbed knit band at the collar, cuffs or hem."
   storm-flap: "Fabric flap covering the front zip, closed with buttons or snaps."
   cargo-pocket: "Large bellowed patch pocket with a flap, on the chest, hip, thigh or sleeve."
   chest-pocket: "Small pocket on the chest; can go with any other pocket type."
-  flap-pocket: "Flat pocket covered by a flap (not bellowed)."
+  flap-pocket: "Flat pocket covered by a flap (not bellowed). Large bellowed pockets are cargo pockets"
   kangaroo-pocket: "Single front pouch pocket open on both sides."
   patch-pocket: "Flat pocket sewn on the outside with no flap."
-  welt-pocket: "Slit pocket finished with a narrow welt."
+  rib-knit-trim: "Knitted, visibly ribbed band at the collar, cuffs or hem, usually a different texture from the body (bomber, baseball). Cuffs or hems gathered with elastic in the body fabric are not rib-knit-trim."
+  drawstring: "Visible cord with ends or toggles that gathers the waist, hem or hood."
+  welt-pocket: "Slit pocket finished with a narrow welt, including slanted hand pockets at the sides."
   
 toe_shape:
   apron-toe: Seam or panel across the vamp forming a raised apron over the toe (moccasin-style).
@@ -150,9 +150,12 @@ closure:
   # --- jackets (2026-12-03) ---
   single-breasted: "Front closing with a single row of buttons."
   double-breasted: "Overlapping front with two parallel rows of buttons."
-  zip-front: "Full front zip opening, centred or off-centre (an off-centre zip also gets asymmetric)."
   snap-front: "Full front opening closed with snap buttons."
-  none: "No full front opening (pullover) or an open front with no fastening."
+  zip-front: "Zip running the whole front, from the neck down to the hem (an off-centre zip also gets asymmetric)."
+  half-zip: "Zip from the neck that stops at the chest; below it the front is closed."
+  none: "No front fastening at all: a plain pullover, or an open front with nothing to close."
+  
+
   # --- bags ---
   zip-closure: Zip along the top opening or around the body (zip-around). A zip only on an external pocket does not count.
   front-flap: Flap or tab folding over the front, held by a hidden magnet or snap or by decorative hardware (logo plaque, medallion). Add a second closure only when a distinct mechanism is clearly visible.
