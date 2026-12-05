@@ -1,0 +1,66 @@
+From ee83da7f3871f66f54d977ea3618a768311f5f0d Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Fri, 4 Dec 2026 13:27:13 +0100
+Subject: [PATCH] RTW: gender optional in genderless training labels (needed
+ only at export)
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_014F1MkD2zmnnDne7YKhB84w
+---
+ configs/dataset_manifest_rtw.yaml | 4 ++--
+ configs/genderless_configs.yaml   | 5 +++--
+ scripts/taxonomy_utils.py         | 7 +++++--
+ 3 files changed, 10 insertions(+), 6 deletions(-)
+
+diff --git a/configs/dataset_manifest_rtw.yaml b/configs/dataset_manifest_rtw.yaml
+index 73b50d3..4d499f1 100644
+--- a/configs/dataset_manifest_rtw.yaml
++++ b/configs/dataset_manifest_rtw.yaml
+@@ -1,6 +1,6 @@
+ # Dataset manifest — RTW adapter (genderless per-category configs: rtw-jackets, ...).
+-# Label files: data/raw/labels/rtw-<category>_batchNN.json, every record with `gender` (women|men).
+-# Men's and women's images of one category may share a batch: the config is genderless.
++# Label files: data/raw/labels/rtw-<category>_batchNN.json. Genderless: one batch per category,
++# men's and women's images together; labels need no `gender` (optional, checked only if present).
+ # Add a batch here only after review + copy into data/raw/labels (runbook section 4).
+ 
+ batches: []
+diff --git a/configs/genderless_configs.yaml b/configs/genderless_configs.yaml
+index e18cabe..c075bbf 100644
+--- a/configs/genderless_configs.yaml
++++ b/configs/genderless_configs.yaml
+@@ -1,6 +1,7 @@
+ # Genderless category configs (decided 2026-12-03, design doc "Jackets (RTW) - VLM tag design v1").
+-# One config per category, men's and women's images in one bucket. The prompt has no gender;
+-# every label carries a `gender` field and export_for_app.py builds the app slug <category>-<gender>.
++# One config per category, men's and women's images in one bucket. The prompt has no gender and
++# training labels need none; at export, gender comes from the client metadata (meta file, or a
++# per-label `gender`) and export_for_app.py builds the app slug <category>-<gender>.
+ # generate_category_configs.py writes configs/categories/generated/<config name>.yaml from each entry:
+ #   macrocategory       app macrocategory slug
+ #   category            app category slug WITHOUT the -<gender> suffix (also the name the model outputs)
+diff --git a/scripts/taxonomy_utils.py b/scripts/taxonomy_utils.py
+index 0f2eb88..8863aee 100644
+--- a/scripts/taxonomy_utils.py
++++ b/scripts/taxonomy_utils.py
+@@ -142,12 +142,15 @@ Issue = tuple[str, str]  # (level, message)
+ 
+ 
+ def validate_gender(spec: ConfigSpec, sample: dict) -> list[Issue]:
+-    """Genderless configs: the label must say which gender it is, and the subcategory must exist for it."""
++    """Genderless configs: gender is optional (training images need none; export takes it from the
++    client metadata). When a label does carry one, it must be valid and the subcategory must exist for it."""
+     if not spec.genderless:
+         return []
+     gender = sample.get("gender")
++    if gender is None:
++        return []
+     if gender not in spec.gender_subs:
+-        return [("error", f"gender {gender!r} missing or invalid (expected one of {sorted(spec.gender_subs)})")]
++        return [("error", f"gender {gender!r} invalid (expected one of {sorted(spec.gender_subs)})")]
+     tags = sample.get("tags")
+     sub = tags.get("subcategory") if isinstance(tags, dict) else None
+     if sub and sub not in spec.gender_subs[gender]:
+-- 
+2.43.0
+

@@ -16,7 +16,8 @@ _decision_order: |-
   1. Fur, faux fur or shearling pile covers the whole outer surface = fur jacket. Fur only on the collar,
      cuffs or hood trim does not count.
   2. Visible baffle quilting (puffed horizontal or vertical channels) across the body = down, at any length.
-  3. No full front opening, put on over the head (at most a short zip or placket at the neck) = anorak.
+  3. The front never opens down to the hem: put on over the head, with at most a zip or placket from the
+     neck that stops at the chest (the lower front is one closed panel, often with a pouch pocket) = anorak.
   4. Ends above or at the natural waist (extremely cropped) = bolero, open or buttoned.
   5. Tailored jacket with lapels (notched, peak or shawl) and a buttoned front = blazer.
   6. Ends clearly below the hip and has a hood or a storm flap over the zip = parka.
@@ -35,7 +36,7 @@ _decision_order: |-
   or numbers are patch; metal studs are stud. Decorative zips on pockets, cuffs or shoulders get no tag.
   one-button, two-button and three-button are used only for single-breasted blazers.
 
-anorak: "Pullover: no full front opening, only a short zip or placket at the neck; often a fixed hood, kangaroo pocket and drawcords."
+anorak: "Pullover: the front opens only from the neck to the chest (half zip or placket), never down to the hem; lower front is a closed panel, often with a kangaroo pocket; usually a fixed hood and drawcords."
 baseball: "Short rib-knit collar, cuffs and hem, snap-button front, sleeves contrasting with the body; often chenille letters."
 biker: "Short, fitted motorcycle jacket: asymmetric zip, or a centre zip with a strap-and-buckle stand collar; leather or waxed canvas, metal hardware."
 blazer: "Tailored jacket with lapels, structured shoulders and a buttoned front, single- or double-breasted, hip length."
@@ -45,7 +46,7 @@ down: "Puffy padded jacket with visible baffle quilting; any length. Padding wit
 field jacket: "Military-style hip-length jacket: bellows pockets (two or four), drawstring at waist or hem, buttoned or tab cuffs; hood optional."
 fur jacket: "Fur, faux fur or shearling pile over the entire garment, not only on the trim."
 lumber: "Heavy shirt-cut jacket in high-contrast check flannel (buffalo check, tartan), shirt collar, button front."
-parka: "Long jacket ending below the hip, with a hood and a storm flap or covered zip; often a fur-trimmed hood and bellows pockets."
+parka: "Long jacket ending below the hip that opens fully from neck to hem, with a hood and a storm flap or covered zip; often a fur-trimmed hood and bellows pockets."
 windbreaker: "Light, flat, unpadded shell with a full front zip or buttons; no rib-knit hem band; hood optional."
 work jacket: "Straight shirt-cut work jacket in solid canvas, twill or denim, point collar, button front, large patch pockets; includes trucker styles."
 other jacket: "Any jacket that matches none of the rules above, e.g. a collarless boucle jacket or a cape-like jacket."

@@ -1,8 +1,27 @@
 # Set `standard` for each entry (see reconcile_taxonomy.py docstring).
 # Remove `note` freely; keep `app_now` and `vlm_attributes`.
 client: base
-fingerprint: 2fb9b7ed1bbc
+fingerprint: 211933f87f0a
 decisions:
+  embellishments:
+    buckle:
+      standard: decorative-buckle
+      app_now: decorative-buckle
+      vlm_attributes:
+      - embellishments
+      note: app name extends the VLM name
+    button:
+      standard: decorative-button
+      app_now: decorative-button
+      vlm_attributes:
+      - embellishments
+      note: app name extends the VLM name
+    lace:
+      standard: lace-trim
+      app_now: lace-trim
+      vlm_attributes:
+      - embellishments
+      note: app name extends the VLM name
   mod_details[accessories]:
     antique-brass:
       standard: antique-brass-hardware
@@ -109,30 +128,72 @@ decisions:
       vlm_attributes:
       - model_details
       note: same value, different spelling
-  subcategory[bags_women]:
-    handbags-women/box bag:
-      standard: box bag
+    buckle:
+      standard: buckle
       app_now: null
       vlm_attributes:
-      - subcategory
+      - closure
       note: not in the app
-    handbags-women/duffle bag:
-      standard: duffle bag
+    button:
+      standard: button
       app_now: null
       vlm_attributes:
-      - subcategory
+      - closure
       note: not in the app
-    clutches-women/minaudière:
-      standard: minaudière
-      app_now: minaudiére
-      vlm_attributes:
-      - subcategory
-      note: app has 'minaudiére' (slug 'minaudiere')
-    backpacks-women/sling bag:
-      standard: sling bag
+    hook:
+      standard: hook
       app_now: null
       vlm_attributes:
-      - subcategory
+      - closure
+      note: not in the app
+    piping:
+      standard: piping
+      app_now: null
+      vlm_attributes:
+      - model_details
+      note: not in the app
+    pull-on:
+      standard: pull-on
+      app_now: null
+      vlm_attributes:
+      - closure
+      note: not in the app
+    snap:
+      standard: snap-front
+      app_now: snap-front
+      vlm_attributes:
+      - closure
+      note: app name extends the VLM name
+    tie:
+      standard: tie
+      app_now: null
+      vlm_attributes:
+      - closure
+      note: not in the app
+    toggle:
+      standard: toggle-closure
+      app_now: toggle-closure
+      vlm_attributes:
+      - closure
+      note: app name extends the VLM name
+    wrap:
+      standard: wrap
+      app_now: null
+      vlm_attributes:
+      - closure
+      note: not in the app
+    zip:
+      standard: zip
+      app_now: null
+      vlm_attributes:
+      - closure
+      note: not in the app
+  mod_details[shoes]:
+    hook-and-loop:
+      standard: hook-and-loop
+      app_now: null
+      vlm_attributes:
+      - closure
       note: not in the app
   subcategory[look]:
     outerwear-men:
@@ -729,59 +790,10 @@ decisions:
       vlm_attributes:
       - category
       note: category not in app for None/None
-  subcategory[shoes_men]:
-    flat-shoes-men/flat mule:
-      standard: flat mule
+  subcategory[rtw-jackets]:
+    jackets:
+      standard: null
       app_now: null
       vlm_attributes:
-      - subcategory
-      note: not in the app
-    sandals-men/flat sandal:
-      standard: flat sandal
-      app_now: null
-      vlm_attributes:
-      - subcategory
-      note: not in the app
-    sandals-men/heeled sandal:
-      standard: heeled sandal
-      app_now: null
-      vlm_attributes:
-      - subcategory
-      note: not in the app
-  subcategory[shoes_women]:
-    flat-shoes-women/flat lace up:
-      standard: flat lace up
-      app_now: null
-      vlm_attributes:
-      - subcategory
-      note: not in the app
-    flat-shoes-women/flat mule:
-      standard: flat mule
-      app_now: null
-      vlm_attributes:
-      - subcategory
-      note: not in the app
-    heeled-shoes-women/heeled lace up:
-      standard: heeled lace up
-      app_now: null
-      vlm_attributes:
-      - subcategory
-      note: not in the app
-    heeled-shoes-women/heeled mule:
-      standard: heeled mule
-      app_now: null
-      vlm_attributes:
-      - subcategory
-      note: not in the app
-    sandals-women/flat sandal:
-      standard: flat sandal
-      app_now: null
-      vlm_attributes:
-      - subcategory
-      note: not in the app
-    sandals-women/heeled sandal:
-      standard: heeled sandal
-      app_now: null
-      vlm_attributes:
-      - subcategory
-      note: not in the app
+      - category
+      note: category not in app for None/ready-to-wear

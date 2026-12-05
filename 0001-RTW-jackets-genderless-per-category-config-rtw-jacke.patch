@@ -1,0 +1,784 @@
+From 0e19249a3358181fee98ac28b1dab698ea803e26 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 3 Dec 2026 16:17:02 +0100
+Subject: [PATCH] RTW jackets: genderless per-category config (rtw-jackets)
+
+- configs/genderless_configs.yaml + generator: one config per RTW category for both
+  genders (union of subcategories, gender_subcategories recorded)
+- category_config: per-config guideline file; no gender line for genderless configs
+  (shoes/bags prompts byte-identical)
+- jackets guideline, rtw_jackets attribute template, jacket value definitions
+- labels carry gender: infer --gender, review export, test files, validation check
+- export_for_app: app category slug = <category>-<gender> for genderless configs
+- _base embellishments: app rename button/buckle/lace -> decorative-button/-buckle, lace-trim
+- RTW adapter files: dataset_manifest_rtw.yaml, model_rtw.yaml (LoRA r32), adapters.yaml
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_014F1MkD2zmnnDne7YKhB84w
+---
+ configs/adapters.yaml                         |  6 +-
+ configs/attributes/rtw_jackets.yaml           | 46 ++++++++++++++++
+ configs/categories/_base.yaml                 |  5 ++
+ configs/categories/generated/rtw-jackets.yaml | 55 +++++++++++++++++++
+ configs/dataset_manifest_rtw.yaml             | 22 ++++++++
+ configs/genderless_configs.yaml               | 15 +++++
+ configs/guidelines/attribute_values.yaml      | 49 +++++++++++++++++
+ configs/guidelines/jackets.yaml               | 51 +++++++++++++++++
+ configs/model_rtw.yaml                        | 48 ++++++++++++++++
+ scripts/category_config.py                    | 18 ++++--
+ scripts/export_for_app.py                     | 29 +++++++---
+ scripts/generate_category_configs.py          | 52 ++++++++++++++++++
+ scripts/infer.py                              | 12 +++-
+ scripts/reconcile_taxonomy.py                 |  2 +-
+ scripts/review_labels.py                      |  1 +
+ scripts/splits.py                             |  7 ++-
+ scripts/taxonomy_utils.py                     | 21 ++++++-
+ 17 files changed, 416 insertions(+), 23 deletions(-)
+ create mode 100644 configs/attributes/rtw_jackets.yaml
+ create mode 100644 configs/categories/generated/rtw-jackets.yaml
+ create mode 100644 configs/dataset_manifest_rtw.yaml
+ create mode 100644 configs/genderless_configs.yaml
+ create mode 100644 configs/guidelines/jackets.yaml
+ create mode 100644 configs/model_rtw.yaml
+
+diff --git a/configs/adapters.yaml b/configs/adapters.yaml
+index 9a19bc2..781465e 100644
+--- a/configs/adapters.yaml
++++ b/configs/adapters.yaml
+@@ -10,5 +10,7 @@ shoes_bags:
+   taxonomy_fingerprint: "17d87825c47e"
+   scores: {subcategory_acc: 0.832, macro_f1: 0.811, shoes_acc: "~0.90", bags_acc: "~0.78"}
+ rtw:
+-  configs: ["ready-to-wear_*"]
+-  version: null
+\ No newline at end of file
++  configs: ["rtw-*"]                 # genderless per-category configs (configs/genderless_configs.yaml)
++  version: null
++  manifest: configs/dataset_manifest_rtw.yaml
++  model_config: configs/model_rtw.yaml
+\ No newline at end of file
+diff --git a/configs/attributes/rtw_jackets.yaml b/configs/attributes/rtw_jackets.yaml
+new file mode 100644
+index 0000000..5f3cb25
+--- /dev/null
++++ b/configs/attributes/rtw_jackets.yaml
+@@ -0,0 +1,46 @@
++# Jacket-specific attributes (RTW, genderless) - loaded on top of _base.yaml for the rtw-jackets config.
++# Drafted 2026-12-03 from Grazia Venneri's RTW Model Details v2 and Finish v3 lists
++# (design doc "Jackets (RTW) - VLM tag design v1"). Every value is the app tag name: no rename needed.
++# Keys defined here override the same keys in _base.yaml for this config only (embellishments).
++# New app tags (approved 2026-12-03, must exist in macro_modeldetails[ready-to-wear] before export):
++#   snap-front, quilted (RTW entry), rib-knit-trim, storm-flap.
++
++closure:
++  type: enum
++  values: [single-breasted, double-breasted, zip-front, snap-front, none]
++  app: {field: mod_details, skip: [none]}
++
++collar:
++  type: enum
++  values: [notched-collar, peak-lapel, shawl-collar, mandarin-collar, collar, high-neck, collarless]
++  app: {field: mod_details}
++
++sleeve_length:
++  type: enum
++  values: [long-sleeve, three-quarter-sleeve, short-sleeve, sleeveless]
++  app: {field: mod_details}
++
++model_details:
++  type: list
++  values: [cropped, fitted, oversized, asymmetric, belted, drawstring,
++           one-button, two-button, three-button, hooded, epaulette, contrast-stitching,
++           quilted, rib-knit-trim, storm-flap,
++           cargo-pocket, chest-pocket, flap-pocket, kangaroo-pocket, patch-pocket, welt-pocket]
++  app: {field: mod_details}
++
++finishing:
++  type: list
++  values: [boucle, canvas, corduroy, denim, fleece, jacquard, knit, satin, tweed, velvet,
++           coated, croc-effect, crinkled, embossed, grained, metallic, patent, printed, python-effect]
++  app: {field: finishing}
++
++# Same list as _base.yaml with three app renames applied (button, buckle, lace).
++embellishments:
++  type: list
++  values:
++    [bead, bow, decorative-button, charm, crystal, feather, flower, fringe, fur, gemstone,
++     logo, mesh-insert, mirror, patch, pearl, pom-pom, ribbon, rope, sequin,
++     tassel, trim, web, decorative-buckle, chain, eyelet, horsebit, stud, embroidery,
++     lace-trim, bird-element, butterfly-element, crown-element, dragon-element,
++     heart-element, leaf-element, leopard-element, moon-element, skull-element,
++     snake-element, star-element, tiger-element]
+diff --git a/configs/categories/_base.yaml b/configs/categories/_base.yaml
+index 337169d..7a24175 100644
+--- a/configs/categories/_base.yaml
++++ b/configs/categories/_base.yaml
+@@ -39,6 +39,11 @@ attributes:
+ 
+   embellishments:
+     type: list
++    # app names renamed 2026-12-03 to stay unique across tag lists; this vocabulary (frozen
++    # shoes+bags adapter) keeps the old words, rtw-* templates use the new ones directly
++    app:
++      field: embellishments
++      rename: {button: decorative-button, buckle: decorative-buckle, lace: lace-trim}
+     values:
+       [bead, bow, button, charm, crystal, feather, flower, fringe, fur, gemstone,
+        logo, mesh-insert, mirror, patch, pearl, pom-pom, ribbon, rope, sequin,
+diff --git a/configs/categories/generated/rtw-jackets.yaml b/configs/categories/generated/rtw-jackets.yaml
+new file mode 100644
+index 0000000..f033617
+--- /dev/null
++++ b/configs/categories/generated/rtw-jackets.yaml
+@@ -0,0 +1,55 @@
++# Auto-generated from category_hierarchy.yaml + configs/genderless_configs.yaml — do not edit manually.
++# Re-generate with: python scripts/generate_category_configs.py
++
++inherits: _base
++genderless: true
++macrocategory: ready-to-wear
++attribute_template: rtw_jackets
++guideline: jackets
++taxonomy:
++  jackets:
++  - anorak
++  - baseball
++  - biker
++  - blazer
++  - bolero
++  - bomber
++  - down
++  - field jacket
++  - fur jacket
++  - lumber
++  - parka
++  - windbreaker
++  - work jacket
++  - other jacket
++gender_subcategories:
++  men:
++  - anorak
++  - baseball
++  - biker
++  - blazer
++  - bolero
++  - bomber
++  - down
++  - field jacket
++  - fur jacket
++  - lumber
++  - parka
++  - windbreaker
++  - work jacket
++  - other jacket
++  women:
++  - anorak
++  - baseball
++  - biker
++  - blazer
++  - bolero
++  - bomber
++  - down
++  - field jacket
++  - fur jacket
++  - lumber
++  - parka
++  - windbreaker
++  - work jacket
++  - other jacket
+diff --git a/configs/dataset_manifest_rtw.yaml b/configs/dataset_manifest_rtw.yaml
+new file mode 100644
+index 0000000..73b50d3
+--- /dev/null
++++ b/configs/dataset_manifest_rtw.yaml
+@@ -0,0 +1,22 @@
++# Dataset manifest — RTW adapter (genderless per-category configs: rtw-jackets, ...).
++# Label files: data/raw/labels/rtw-<category>_batchNN.json, every record with `gender` (women|men).
++# Men's and women's images of one category may share a batch: the config is genderless.
++# Add a batch here only after review + copy into data/raw/labels (runbook section 4).
++
++batches: []
++  # - name: rtw-jackets_batch01
++  #   labels: data/raw/labels/rtw-jackets_batch01.json
++  #   images_dir: data/raw/images/rtw-jackets_batch01
++
++splits:
++  val_ratio: 0.10
++  test_ratio: 0.05
++  seed: 42
++  test_per_subcategory: 4      # per (config, subcategory): both genders together
++
++# Shared with the shoes+bags adapter: test images are frozen per image, whatever the manifest.
++# Never run prepare_dataset --resplit with this manifest: it would rebuild the registry from RTW images only.
++split_registry: configs/split_registry.json
++
++# Separate output dir: never overwrite the shoes+bags splits
++output_dir: data/splits_rtw
+diff --git a/configs/genderless_configs.yaml b/configs/genderless_configs.yaml
+new file mode 100644
+index 0000000..e18cabe
+--- /dev/null
++++ b/configs/genderless_configs.yaml
+@@ -0,0 +1,15 @@
++# Genderless category configs (decided 2026-12-03, design doc "Jackets (RTW) - VLM tag design v1").
++# One config per category, men's and women's images in one bucket. The prompt has no gender;
++# every label carries a `gender` field and export_for_app.py builds the app slug <category>-<gender>.
++# generate_category_configs.py writes configs/categories/generated/<config name>.yaml from each entry:
++#   macrocategory       app macrocategory slug
++#   category            app category slug WITHOUT the -<gender> suffix (also the name the model outputs)
++#   attribute_template  configs/attributes/<name>.yaml
++#   guideline           configs/guidelines/<name>.yaml
++# Add one entry per RTW category as it enters the project.
++
++rtw-jackets:
++  macrocategory: ready-to-wear
++  category: jackets
++  attribute_template: rtw_jackets
++  guideline: jackets
+diff --git a/configs/guidelines/attribute_values.yaml b/configs/guidelines/attribute_values.yaml
+index 3888875..228ae92 100644
+--- a/configs/guidelines/attribute_values.yaml
++++ b/configs/guidelines/attribute_values.yaml
+@@ -78,6 +78,10 @@ embellishments:
+   leopard-element: "Sculpted or applied leopard motif (e.g. a leopard-head clasp). A leopard print is pattern."
+   snake-element: "Sculpted or applied snake motif (e.g. a snake-shaped ring or clasp). A snake print is pattern."
+   tiger-element: "Sculpted or applied tiger motif (e.g. a tiger-head clasp). Wins over charm, stud and chain. A tiger print is pattern."
++  # --- renamed app tags (2026-12-03): RTW configs use these names; shoes/bags keep button, buckle, lace ---
++  decorative-button: "Decorative button, not a functional closure."
++  decorative-buckle: "Ornamental buckle that is part of the design (oversized, several in a row), not an ordinary fastening."
++  lace-trim: "Lace trim, or lace panels inserted into another material. A garment made entirely of lace is the finishing lace."
+ 
+ model_details:
+   quilted: Padded surface stitched in a diamond or grid pattern (a construction detail, not a finishing).
+@@ -90,6 +94,27 @@ model_details:
+   ankle-strap: Strap around the ankle, above the heel bone, fastened by buckle, button or hook. A strap cupping the back of the heel is a heel strap (slingback), not tagged. Not an instep strap; not used on boots.
+   ankle-wrap: Long straps, ribbons or laces wound around the ankle or lower leg and tied, more than one turn.
+   cap-toe: Separate panel covering the toe, set off by a seam or a contrasting colour or material. A toe that only differs in finish, with no seam, is not a cap-toe.
++  # --- jackets (2026-12-03); quilted keeps the definition above ---
++  cropped: "Hem ends above the natural waist."
++  fitted: "Close to the body, shaped by darts or seams."
++  oversized: "Deliberately enlarged proportions, dropped shoulders."
++  asymmetric: "Closure line, hem or neckline not mirrored left and right (e.g. a diagonal zip)."
++  belted: "Waist marked by a belt, self-belt or tie."
++  drawstring: "Cord threaded through a channel to gather the waist, hem or hood."
++  one-button: "Single-breasted blazer closing with one button."
++  two-button: "Single-breasted blazer closing with two buttons."
++  three-button: "Single-breasted blazer closing with three buttons."
++  hooded: "Attached hood, fixed or detachable."
++  epaulette: "Strap on the shoulder fastened with a button."
++  contrast-stitching: "Visible stitching in a colour contrasting with the fabric."
++  rib-knit-trim: "Stretchy ribbed knit band at the collar, cuffs or hem."
++  storm-flap: "Fabric flap covering the front zip, closed with buttons or snaps."
++  cargo-pocket: "Large bellowed patch pocket with a flap, on the chest, hip, thigh or sleeve."
++  chest-pocket: "Small pocket on the chest; can go with any other pocket type."
++  flap-pocket: "Flat pocket covered by a flap (not bellowed)."
++  kangaroo-pocket: "Single front pouch pocket open on both sides."
++  patch-pocket: "Flat pocket sewn on the outside with no flap."
++  welt-pocket: "Slit pocket finished with a narrow welt."
+   
+ toe_shape:
+   apron-toe: Seam or panel across the vamp forming a raised apron over the toe (moccasin-style).
+@@ -122,6 +147,12 @@ closure:
+   wrap: Front panels overlap across the body and are held by a tie, belt or inner button (wrap dress, wrap coat).
+   toggle: Wooden, horn or metal toggles passed through loops (duffle coat).
+   pull-on: No fastening; pulled over the head or up at the waist (knitwear, T-shirts, elastic-waist trousers).
++  # --- jackets (2026-12-03) ---
++  single-breasted: "Front closing with a single row of buttons."
++  double-breasted: "Overlapping front with two parallel rows of buttons."
++  zip-front: "Full front zip opening, centred or off-centre (an off-centre zip also gets asymmetric)."
++  snap-front: "Full front opening closed with snap buttons."
++  none: "No full front opening (pullover) or an open front with no fastening."
+   # --- bags ---
+   zip-closure: Zip along the top opening or around the body (zip-around). A zip only on an external pocket does not count.
+   front-flap: Flap or tab folding over the front, held by a hidden magnet or snap or by decorative hardware (logo plaque, medallion). Add a second closure only when a distinct mechanism is clearly visible.
+@@ -134,6 +165,24 @@ closure:
+   hook-closure: Metal hook, clip or sliding clasp that catches a ring, loop or bar, or a rigid ring or clamp clipped over the top edge to hold the opening shut.
+   buckle-closure: Functional buckle on a strap fastening the flap or opening; a decorative buckle is an embellishment.
+   open-top: No visible fastening and no flap; the opening stays open or closes only with an interior magnet or hook that cannot be seen.
++
++collar:
++  # --- jackets (2026-12-03) ---
++  notched-collar: "Lapel with a V-shaped notch where collar meets lapel."
++  peak-lapel: "Lapel whose points turn up towards the shoulders."
++  shawl-collar: "Rounded, continuous lapel with no notch."
++  mandarin-collar: "Short stand-up collar with no fold (stand collar)."
++  collar: "Shirt-style collar that folds over, with points."
++  high-neck: "Neck rising up the neck, including funnel necks."
++  collarless: "Neckline with no collar or lapel."
++
++sleeve_length:
++  # --- jackets (2026-12-03) ---
++  long-sleeve: "Sleeve to the wrist."
++  three-quarter-sleeve: "Sleeve ending between elbow and wrist."
++  short-sleeve: "Sleeve ending above the elbow."
++  sleeveless: "No sleeves."
++
+ material:
+   python: Real python skin. Leather embossed or printed to imitate python is leather with the finishing python-effect.
+ 
+diff --git a/configs/guidelines/jackets.yaml b/configs/guidelines/jackets.yaml
+new file mode 100644
+index 0000000..9716487
+--- /dev/null
++++ b/configs/guidelines/jackets.yaml
+@@ -0,0 +1,51 @@
++# Decisive visual markers per jacket subcategory (RTW, genderless), drafted 2026-12-03 from
++# Grazia Venneri's "Jackets Taxonomy v11" and the design doc "Jackets (RTW) - VLM tag design v1".
++# Loaded for configs that declare `guideline: jackets` (rtw-jackets). Keys are subcategory names
++# exactly as in category_hierarchy.yaml; keys starting with "_" are prompt blocks.
++# `_decision_order` has no gender suffix: the RTW prompt has no gender.
++# Editing this file changes the prompt: re-run prepare_dataset.py and retrain afterwards.
++# NOTE: comments are NOT printed in the prompt. Rules the model must know go in the blocks below.
++# Shared rules used below:
++#   Judge the garment's construction, not the styling (worn open, belted, sleeves rolled up).
++#   LENGTH is read on the garment's own hem: above or at the natural waist / at the hip / below the hip.
++#   RIB-KNIT = stretchy ribbed knit band (rib-knit-trim in model_details).
++
++_decision_order: |-
++  Decide the subcategory by checking these questions IN ORDER; the first one that applies decides.
++  Judge the jacket's construction, not how it is styled (worn open, belted, sleeves rolled up).
++  1. Fur, faux fur or shearling pile covers the whole outer surface = fur jacket. Fur only on the collar,
++     cuffs or hood trim does not count.
++  2. Visible baffle quilting (puffed horizontal or vertical channels) across the body = down, at any length.
++  3. No full front opening, put on over the head (at most a short zip or placket at the neck) = anorak.
++  4. Ends above or at the natural waist (extremely cropped) = bolero, open or buttoned.
++  5. Tailored jacket with lapels (notched, peak or shawl) and a buttoned front = blazer.
++  6. Ends clearly below the hip and has a hood or a storm flap over the zip = parka.
++  7. Rib-knit cuffs AND a rib-knit hem band: snap front with sleeves in a different colour or material
++     from the body = baseball; otherwise = bomber.
++  8. Diagonal asymmetric zip, or a centre zip with a stand collar fastened by a strap or buckle, in leather
++     or heavy waxed canvas = biker.
++  9. Ends at the hip, with bellows (cargo) pockets, a drawstring at the waist or hem, and buttoned or tab
++     cuffs (not rib-knit) = field jacket.
++  10. Thin, flat, unpadded shell (nylon or polyester type) with a full front opening = windbreaker.
++  11. Shirt-cut jacket with a shirt collar and button front: high-contrast check flannel = lumber;
++      solid canvas, twill or denim, usually with large patch pockets = work jacket.
++  12. Otherwise = other jacket.
++  Tagging notes for jackets: buttons, snaps and zips that close the jacket are closure, never the
++  embellishment decorative-button. A fur-trimmed hood or collar is the embellishment fur. Chenille letters
++  or numbers are patch; metal studs are stud. Decorative zips on pockets, cuffs or shoulders get no tag.
++  one-button, two-button and three-button are used only for single-breasted blazers.
++
++anorak: "Pullover: no full front opening, only a short zip or placket at the neck; often a fixed hood, kangaroo pocket and drawcords."
++baseball: "Short rib-knit collar, cuffs and hem, snap-button front, sleeves contrasting with the body; often chenille letters."
++biker: "Short, fitted motorcycle jacket: asymmetric zip, or a centre zip with a strap-and-buckle stand collar; leather or waxed canvas, metal hardware."
++blazer: "Tailored jacket with lapels, structured shoulders and a buttoned front, single- or double-breasted, hip length."
++bolero: "Extremely cropped, ending above or at the waist: open front with no closure, or a fitted spencer buttoned up to a stand collar."
++bomber: "Short jacket with rib-knit cuffs and hem band, centre zip or buttons, no bellows pockets and no waist drawcord; a hood is allowed."
++down: "Puffy padded jacket with visible baffle quilting; any length. Padding without baffles is not down."
++field jacket: "Military-style hip-length jacket: bellows pockets (two or four), drawstring at waist or hem, buttoned or tab cuffs; hood optional."
++fur jacket: "Fur, faux fur or shearling pile over the entire garment, not only on the trim."
++lumber: "Heavy shirt-cut jacket in high-contrast check flannel (buffalo check, tartan), shirt collar, button front."
++parka: "Long jacket ending below the hip, with a hood and a storm flap or covered zip; often a fur-trimmed hood and bellows pockets."
++windbreaker: "Light, flat, unpadded shell with a full front zip or buttons; no rib-knit hem band; hood optional."
++work jacket: "Straight shirt-cut work jacket in solid canvas, twill or denim, point collar, button front, large patch pockets; includes trucker styles."
++other jacket: "Any jacket that matches none of the rules above, e.g. a collarless boucle jacket or a cape-like jacket."
+diff --git a/configs/model_rtw.yaml b/configs/model_rtw.yaml
+new file mode 100644
+index 0000000..dae1f33
+--- /dev/null
++++ b/configs/model_rtw.yaml
+@@ -0,0 +1,48 @@
++# Qwen3-VL-8B QLoRA — RTW adapter (genderless per-category configs). Copied from model_shoes_bags.yaml;
++# differences: LoRA rank 32 (many categories in one adapter), output_dir, data paths.
++# Hardware target: RTX 3090 (24 GB VRAM), 128 GB RAM
++
++model:
++  name: "unsloth/Qwen3-VL-8B-Instruct-unsloth-bnb-4bit"
++  max_seq_length: 8192
++  load_in_4bit: true
++  dtype: "float16"
++
++lora:
++  r: 32
++  lora_alpha: 32
++  lora_dropout: 0.05
++  bias: "none"
++  target_modules:
++    - "q_proj"
++    - "k_proj"
++    - "v_proj"
++    - "o_proj"
++    - "gate_proj"
++    - "up_proj"
++    - "down_proj"
++  use_gradient_checkpointing: "unsloth"
++
++training:
++  output_dir: "models/qwen3vl_rtw_v1"
++  num_train_epochs: 3
++  save_total_limit: 3
++  per_device_train_batch_size: 2
++  gradient_accumulation_steps: 4
++  learning_rate: 2.0e-4
++  lr_scheduler_type: "cosine"
++  warmup_ratio: 0.05
++  weight_decay: 0.01
++  fp16: true
++  logging_steps: 10
++  save_strategy: "epoch"
++  eval_strategy: "epoch"
++  seed: 42
++  dataloader_num_workers: 4
++  per_device_eval_batch_size: 1
++
++data:
++  train_path: "data/splits_rtw/train.parquet"
++  val_path: "data/splits_rtw/val.parquet"
++  test_path: "data/splits_rtw/test.parquet"
++  max_samples: null
+diff --git a/scripts/category_config.py b/scripts/category_config.py
+index 20c7945..634de3a 100644
+--- a/scripts/category_config.py
++++ b/scripts/category_config.py
+@@ -7,6 +7,8 @@ Files:
+   configs/categories/_base.yaml             — shared attributes (color, material, ...)
+   configs/attributes/<macrocat>.yaml        — macrocategory-specific attributes
+   configs/categories/generated/<name>.yaml  — taxonomy (auto-generated from hierarchy)
++  configs/guidelines/<macrocat or guideline>.yaml — decision order + subcategory markers
++  Genderless configs (`genderless: true`, e.g. rtw-jackets) print no gender line.
+ 
+ Usage:
+     from category_config import build_system_prompt, list_configs
+@@ -97,7 +99,8 @@ def load_category_config(name: str) -> dict:
+ 
+     macrocat = config.get("macrocategory")
+     if macrocat and not config.get("includes_all_generated"):
+-        guidelines = load_guidelines(macrocat)
++        # a config may name its own guideline file (genderless RTW configs: guidelines/<category>.yaml)
++        guidelines = load_guidelines(config.get("guideline") or macrocat)
+         if guidelines:
+             result["guidelines"] = guidelines
+ 
+@@ -151,7 +154,10 @@ def build_system_prompt(
+     templates = config.get("prompt_templates", {})
+     template = templates.get(image_type, templates.get("product", ""))
+ 
++    genderless = bool(config.get("genderless"))
+     gender = gender or config.get("gender", "unknown")
++    # genderless configs: no gender line, so the model never learns gender shortcuts
++    gender_line = "" if genderless else f"Gender context: {gender}\n"
+     macrocat = config.get("macrocategory", "unknown")
+ 
+     taxonomy_str = _format_taxonomy(config.get("taxonomy", {}))
+@@ -159,7 +165,7 @@ def build_system_prompt(
+ 
+     g_str = _format_guidelines(config.get("taxonomy", {}), config.get("guidelines", {}))
+     
+-    order_str = _format_decision_order(config.get("guidelines", {}), gender)
++    order_str = _format_decision_order(config.get("guidelines", {}), None if genderless else gender)
+     order_block = f"\n\nDecision order (apply before the subcategory guidelines):\n{order_str}" if order_str else ""
+     
+     guidelines_block = (
+@@ -171,8 +177,7 @@ def build_system_prompt(
+ 
+     prompt = f"""{template}
+ 
+-Gender context: {gender}
+-Macrocategory: {macrocat}
++{gender_line}Macrocategory: {macrocat}
+ 
+ You MUST classify this item using EXACTLY one category and one subcategory
+ from the taxonomy below. Output the exact names as shown.
+@@ -185,9 +190,10 @@ Additional attributes (use controlled vocabulary):
+ 
+     return prompt.strip()
+ 
+-def _format_decision_order(guidelines: dict, gender: str) -> str:
++def _format_decision_order(guidelines: dict, gender: str | None) -> str:
+     """Optional `_decision_order_<gender>` (or `_decision_order`) block from the guidelines file."""
+-    text = (guidelines or {}).get(f"_decision_order_{gender}") or (guidelines or {}).get("_decision_order")
++    text = ((guidelines or {}).get(f"_decision_order_{gender}") if gender else None) \
++        or (guidelines or {}).get("_decision_order")
+     if not text:
+         return ""
+     return "\n".join(f"    {line}" if line.strip() else "" for line in str(text).strip().splitlines())
+diff --git a/scripts/export_for_app.py b/scripts/export_for_app.py
+index 3c9d7a5..a7eff3d 100644
+--- a/scripts/export_for_app.py
++++ b/scripts/export_for_app.py
+@@ -29,7 +29,8 @@ Meta YAML:
+       year: "2019"
+       published: false        # default false: check in the app, then publish
+       gender: women           # optional ASSERTIONS: must match the category config, never override it
+-      macrocategory: bags
++      macrocategory: bags     # (genderless rtw-* configs: gender comes from each label's `gender`;
++                              #  here it only fills labels that have none)
+     per_image_csv: path.csv   # optional: key column `slug` (item slug) or `image` (file name)
+                               # + whitelisted columns; overrides defaults. List values comma-separated.
+ """
+@@ -141,27 +142,36 @@ class Bridge:
+     def row(self, item: dict, cfg_name: str, meta: dict, images_dir: Path, auto_title: bool) -> tuple[dict, list[str]]:
+         errs: list[str] = []
+         cfg = self.cfg(cfg_name)
+-        gender, macro = cfg.get("gender"), cfg.get("macrocategory")
++        genderless = bool(cfg.get("genderless"))
++        macro = cfg.get("macrocategory")
++        # genderless configs (rtw-*): gender is label metadata (meta default only fills a missing one)
++        gender = cfg.get("gender") or (str(item.get("gender") or meta.get("gender") or "").strip().lower() or None
++                                       if genderless else None)
+         tags = item.get("tags")
+         image = Path(str(item.get("image", ""))).name
+         stem = Path(image).stem
+         row: dict = {"name": stem, "slug": slug(stem), "gender": gender, "macrocategory": macro}
++        if genderless and gender not in ("women", "men"):
++            errs.append(f"genderless config {cfg_name!r}: label gender {gender!r} must be women or men")
++            return row, errs
+ 
+         # taxonomy: category slug + subcategory SLUG resolved through the app tree
++        # (the app stores gendered categories: genderless `jackets` + women -> `jackets-women`)
+         tree = self.tree(gender, macro)
+         cat, sub = tags.get("category"), tags.get("subcategory")
+-        if cat not in tree:
+-            errs.append(f"category {cat!r} not in app for {gender}/{macro}")
++        app_cat = f"{cat}-{gender}" if genderless and cat else cat
++        if app_cat not in tree:
++            errs.append(f"category {app_cat!r} not in app for {gender}/{macro}")
+         else:
+-            row["category"] = cat
+-            subs = {e.name: e.slug for e in tree[cat]}
++            row["category"] = app_cat
++            subs = {e.name: e.slug for e in tree[app_cat]}
+             if subs:
+                 if sub in subs:
+                     row["subcategory"] = subs[sub]
+                 else:
+-                    errs.append(f"subcategory {sub!r} not under {cat!r} in app")
++                    errs.append(f"subcategory {sub!r} not under {app_cat!r} in app")
+             elif sub:
+-                errs.append(f"category {cat!r} has no subcategories in app, got {sub!r}")
++                errs.append(f"category {app_cat!r} has no subcategories in app, got {sub!r}")
+ 
+         # attributes -> importer columns, via the same mapping the reconciliation used
+         cols: dict[str, list[str]] = {}
+@@ -279,7 +289,8 @@ def main() -> int:
+             continue
+         rows.append(row)
+         samples.append({"image": image, "category_config": cfg_name, "image_type": it.get("image_type", "product"),
+-                        "description": row["description"], "tags": it["tags"], "_batch": a.input.stem})
++                        "description": row["description"], "tags": it["tags"], "_batch": a.input.stem,
++                        **({"gender": row["gender"]} if row.get("gender") else {})})
+ 
+     # training gate on everything that passed the app gate
+     if samples and not validate_samples(samples, strict=not a.allow_warnings):
+diff --git a/scripts/generate_category_configs.py b/scripts/generate_category_configs.py
+index 8626835..966a720 100644
+--- a/scripts/generate_category_configs.py
++++ b/scripts/generate_category_configs.py
+@@ -95,6 +95,39 @@ def build_config(
+     return config
+ 
+ 
++def build_genderless_config(name: str, spec: dict, taxonomy: dict) -> dict:
++    """One config per category for both genders (configs/genderless_configs.yaml).
++
++    The taxonomy holds the base category (e.g. `jackets`) with the union of the men's and
++    women's subcategories; `gender_subcategories` records which gender has which, so the
++    label check and the app export can reject a gender-only subcategory on the wrong gender.
++    """
++    macro, base = spec["macrocategory"], spec["category"]
++    union: list[str] = []
++    by_gender: dict[str, list[str]] = {}
++    for gender, gender_data in taxonomy.items():
++        macro_data = (gender_data.get("macrocategories") or {}).get(macro) or {}
++        tree = extract_taxonomy_tree(macro_data)
++        subs = tree.get(f"{base}-{gender}")
++        if subs is None:
++            continue
++        by_gender[gender] = subs
++        union += [s for s in subs if s not in union]
++    if not by_gender:
++        raise SystemExit(f"{name}: no category '{base}-<gender>' under {macro} in the taxonomy")
++    return {
++        "# Auto-generated from category_hierarchy.yaml + configs/genderless_configs.yaml — do not edit manually.": None,
++        "# Re-generate with: python scripts/generate_category_configs.py": None,
++        "inherits": "_base",
++        "genderless": True,
++        "macrocategory": macro,
++        "attribute_template": spec["attribute_template"],
++        "guideline": spec["guideline"],
++        "taxonomy": {base: union},
++        "gender_subcategories": by_gender,
++    }
++
++
+ def write_config(config: dict, path: Path) -> None:
+     """Write config to YAML, handling the comment pseudo-keys."""
+     lines = []
+@@ -129,6 +162,11 @@ def main():
+         "--output-dir", type=Path,
+         default=Path("configs/categories/generated"),
+     )
++    parser.add_argument(
++        "--genderless", type=Path,
++        default=Path("configs/genderless_configs.yaml"),
++        help="genderless per-category configs to generate (RTW)",
++    )
+     args = parser.parse_args()
+ 
+     if not args.taxonomy.exists():
+@@ -167,6 +205,20 @@ def main():
+                 config_name, n_cats, n_subcats,
+             )
+ 
++    # Genderless per-category configs (RTW): one bucket for men and women
++    if args.genderless.exists():
++        with open(args.genderless, encoding="utf-8") as f:
++            genderless = yaml.safe_load(f) or {}
++        for name, spec in genderless.items():
++            config = build_genderless_config(name, spec, taxonomy)
++            only = {g: [s for s in subs if any(s not in o for gg, o in config["gender_subcategories"].items() if gg != g)]
++                    for g, subs in config["gender_subcategories"].items()}
++            write_config(config, args.output_dir / f"{name}.yaml")
++            generated.append(name)
++            base = spec["category"]
++            log.info("Generated %-30s  genderless, %3d subcategories%s", name, len(config["taxonomy"][base]),
++                     "".join(f", {g}-only: {v}" for g, v in only.items() if v))
++
+     # Generate a look config that includes all macrocategories
+     look_config = {
+         "# Auto-generated — includes all taxonomy for multi-item images": None,
+diff --git a/scripts/infer.py b/scripts/infer.py
+index 3b13fad..05b4ba9 100644
+--- a/scripts/infer.py
++++ b/scripts/infer.py
+@@ -12,12 +12,15 @@ Usage:
+     # Single image, look/runway
+     python scripts/infer.py --image runway.jpg --category look
+ 
+-    # Batch with a manifest CSV (image_path, category_config, image_type)
++    # Batch with a manifest CSV (image_path, category_config, image_type[, gender])
+     python scripts/infer.py --manifest data/raw/batch_manifest.csv
+ 
+     # Batch directory (defaults to "shoes" category)
+     python scripts/infer.py --images-dir data/raw/images --category shoes_women
+ 
++    # Genderless RTW config: the gender is metadata (never in the prompt), recorded in the output
++    python scripts/infer.py --images-dir data/raw/images/rtw-jackets_batch01_women \
++        --category rtw-jackets --gender women
+     # With fine-tuned adapter
+     python scripts/infer.py --image shoe.jpg --category shoes_women \
+         --adapter models/qwen3vl/final
+@@ -135,6 +138,7 @@ def load_manifest(path: Path) -> list[dict]:
+                 "image_path": Path(row["image_path"]),
+                 "category": row.get("category_config", "shoes"),
+                 "image_type": row.get("image_type", "product"),
++                "gender": row.get("gender") or None,
+             })
+     return items
+ 
+@@ -151,6 +155,9 @@ def main():
+                         help="Category config to use (ignored with --manifest)")
+     parser.add_argument("--image-type", type=str, default="product",
+                         choices=["product", "look"])
++    parser.add_argument("--gender", type=str, default=None, choices=["women", "men"],
++                        help="gender metadata written to each result (genderless configs need it; "
++                             "a manifest `gender` column wins)")
+     parser.add_argument("--adapter", type=str, default=None)
+     parser.add_argument("--output", type=Path, default=Path("outputs/results.json"))
+     parser.add_argument("--extensions", nargs="+",
+@@ -187,6 +194,9 @@ def main():
+             result["image"] = str(item["image_path"])
+             result["category_config"] = item["category"]
+             result["image_type"] = item["image_type"]
++            gender = item.get("gender") or args.gender
++            if gender:
++                result["gender"] = gender
+             results.append(result)
+         except Exception as e:
+             log.error("Failed on %s: %s", item["image_path"], e)
+diff --git a/scripts/reconcile_taxonomy.py b/scripts/reconcile_taxonomy.py
+index fd58a6d..379702d 100644
+--- a/scripts/reconcile_taxonomy.py
++++ b/scripts/reconcile_taxonomy.py
+@@ -44,7 +44,7 @@ DEFAULT_FIELDS = {
+ # suggestion hints only (the decision is yours)
+ HINTS = {"hardware_color": "{v}-hardware"}
+ # attribute template file -> app macrocategory slug
+-TEMPLATE_MACRO = {"ready_to_wear": "ready-to-wear"}
++TEMPLATE_MACRO = {"ready_to_wear": "ready-to-wear", "rtw_jackets": "ready-to-wear"}
+ 
+ 
+ def load_yaml(path: Path) -> dict:
+diff --git a/scripts/review_labels.py b/scripts/review_labels.py
+index bdab508..1dadfa7 100644
+--- a/scripts/review_labels.py
++++ b/scripts/review_labels.py
+@@ -574,6 +574,7 @@ function exportLabels() {{
+       image: d.image.split('/').pop(),
+       category_config: d.category_config || CATEGORY,
+       image_type: d.image_type || 'product',
++      ...(d.gender ? {{ gender: d.gender }} : {{}}),
+       description: d.description,
+       tags: d.tags,
+     }}));
+diff --git a/scripts/splits.py b/scripts/splits.py
+index 40b7c74..546fa49 100644
+--- a/scripts/splits.py
++++ b/scripts/splits.py
+@@ -108,12 +108,13 @@ def write_test_files(test_samples: list[dict], output_dir: Path) -> None:
+     output_dir.mkdir(parents=True, exist_ok=True)
+     with open(output_dir / "test_manifest.csv", "w", newline="", encoding="utf-8") as f:
+         w = csv.writer(f)
+-        w.writerow(["image_path", "category_config", "image_type"])
++        w.writerow(["image_path", "category_config", "image_type", "gender"])
+         for s in test_samples:
+-            w.writerow([s["_abs_image_path"], s.get("category_config", "shoes_women"), s.get("image_type", "product")])
++            w.writerow([s["_abs_image_path"], s.get("category_config", "shoes_women"), s.get("image_type", "product"),
++                        s.get("gender") or ""])
+     labels = [{"image": s["image"], "category_config": s.get("category_config", "shoes_women"),
+                "image_type": s.get("image_type", "product"), "description": s.get("description", ""),
+-               "tags": s.get("tags")} for s in test_samples]
++               "tags": s.get("tags"), **({"gender": s["gender"]} if s.get("gender") else {})} for s in test_samples]
+     (output_dir / "test_labels.json").write_text(json.dumps(labels, indent=1, ensure_ascii=False), encoding="utf-8")
+     log.info("Wrote %s and %s (%d test images)", output_dir / "test_manifest.csv",
+              output_dir / "test_labels.json", len(test_samples))
+diff --git a/scripts/taxonomy_utils.py b/scripts/taxonomy_utils.py
+index ffc0142..0f2eb88 100644
+--- a/scripts/taxonomy_utils.py
++++ b/scripts/taxonomy_utils.py
+@@ -79,6 +79,11 @@ class ConfigSpec:
+                 "values": self._values_of(attrs, attr),
+             }
+         self.allowed_keys = set(CORE_KEYS) | set(self.attrs)
++        # genderless configs (rtw-*): labels carry `gender`; some subcategories exist for one gender only
++        self.genderless: bool = bool(config.get("genderless"))
++        self.gender_subs: dict[str, set[str]] = {
++            g: {str(x) for x in (subs or [])} for g, subs in (config.get("gender_subcategories") or {}).items()
++        }
+ 
+         # value -> attributes whose vocabulary contains it. Attributes that share one
+         # vocabulary (material / secondary_materials, primary_color / secondary_colors)
+@@ -136,6 +141,20 @@ def find_duplicate_subcategories(taxonomy: dict[str, list[str]]) -> dict[str, li
+ Issue = tuple[str, str]  # (level, message)
+ 
+ 
++def validate_gender(spec: ConfigSpec, sample: dict) -> list[Issue]:
++    """Genderless configs: the label must say which gender it is, and the subcategory must exist for it."""
++    if not spec.genderless:
++        return []
++    gender = sample.get("gender")
++    if gender not in spec.gender_subs:
++        return [("error", f"gender {gender!r} missing or invalid (expected one of {sorted(spec.gender_subs)})")]
++    tags = sample.get("tags")
++    sub = tags.get("subcategory") if isinstance(tags, dict) else None
++    if sub and sub not in spec.gender_subs[gender]:
++        return [("error", f"subcategory {sub!r} does not exist for {gender}")]
++    return []
++
++
+ def validate_tags(spec: ConfigSpec, tags) -> list[Issue]:
+     """Return a list of (level, message). Empty list = fully valid."""
+     if not isinstance(tags, dict):
+@@ -404,7 +423,7 @@ def validate_samples(samples: list[dict], strict: bool = False) -> bool:
+             total_err += 1
+             continue
+ 
+-        issues = validate_tags(spec, tags)
++        issues = validate_tags(spec, tags) + validate_gender(spec, s)
+         if not issues:
+             continue
+         has_err = any(level == "error" for level, _ in issues)
+-- 
+2.43.0
+
