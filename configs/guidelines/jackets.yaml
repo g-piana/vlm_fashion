@@ -21,8 +21,9 @@ _decision_order: |-
   4. Ends above or at the natural waist (extremely cropped) = bolero, open or buttoned.
   5. Tailored jacket with lapels (notched, peak or shawl) and a buttoned front = blazer.
   6. Ends clearly below the hip and has a hood or a storm flap over the zip = parka.
-  7. Rib-knit cuffs AND a rib-knit hem band: snap front with sleeves in a different colour or material
-     from the body = baseball; otherwise = bomber.
+  7. Rib-knit cuffs AND a rib-knit hem band: snap-button front, or applied letters or numbers = baseball
+     (striped rib-knit and sleeves contrasting with the body are common but not required); otherwise
+     (zip or plain buttons, no applied letters) = bomber.
   8. Diagonal asymmetric zip, or a centre zip with a stand collar fastened by a strap or buckle, in leather
      or heavy waxed canvas = biker.
   9. Ends at the hip, with bellows (cargo) pockets, a drawstring at the waist or hem, and buttoned or tab
@@ -35,17 +36,20 @@ _decision_order: |-
   embellishment decorative-button. A fur-trimmed hood or collar is the embellishment fur. Chenille letters
   or numbers are patch; metal studs are stud. Decorative zips on pockets, cuffs or shoulders get no tag.
   one-button, two-button and three-button are used only for single-breasted blazers.
-  Material and finishing come only from what is visible: matte fabric with a visible weave and soft wrinkles
-  = cotton; smooth fabric with a slight sheen and crisp creases = nylon (also for polyester-like shells);
-  if unsure, leave material empty. canvas only for heavy fabric with a coarse visible weave. coated only for
-  a visibly glossy, rubbery or waxed surface, never for water resistance alone.
-  
+  Material is the most likely fibre for what the fabric looks like, applied the same way every time:
+  denim, canvas, corduroy or matte woven = cotton; smooth technical or puffer shell = nylon; satin face =
+  cotton (finishing satin); tweed, boucle, check flannel, felted wool or smooth suiting = wool; visible
+  knit = wool (finishing knit); smooth leather = leather; napped = suede; suede with woolly pile = shearling;
+  fur pile all over = faux-fur unless real fur is obvious. Leave material empty only when none of these fits.
+  canvas only for heavy fabric with a coarse visible weave. coated only for a visibly glossy, rubbery or
+  waxed surface, never for water resistance alone.
+
 anorak: "Pullover: the lower front is a closed panel, often with a kangaroo pocket or cargo pockets; a half zip or short placket at the top is normal (closure half-zip); usually a fixed hood and drawcords."
-baseball: "Short rib-knit collar, cuffs and hem, snap-button front, sleeves contrasting with the body; often chenille letters."
+baseball: "Rib-knit collar, cuffs and hem (often striped), snap-button front; often applied chenille or felt letters and numbers, and sleeves contrasting with the body."
+bomber: "Short jacket with rib-knit cuffs and hem band, zip or plain-button front, no applied letters or numbers, no bellows pockets and no waist drawcord; a hood is allowed."
 biker: "Short, fitted motorcycle jacket: asymmetric zip, or a centre zip with a strap-and-buckle stand collar; leather or waxed canvas, metal hardware."
 blazer: "Tailored jacket with lapels, structured shoulders and a buttoned front, single- or double-breasted, hip length."
 bolero: "Extremely cropped, ending above or at the waist: open front with no closure, or a fitted spencer buttoned up to a stand collar."
-bomber: "Short jacket with rib-knit cuffs and hem band, centre zip or buttons, no bellows pockets and no waist drawcord; a hood is allowed."
 down: "Puffy padded jacket with visible baffle quilting; any length. Padding without baffles is not down."
 field jacket: "Military-style hip-length jacket: bellows pockets (two or four), drawstring at waist or hem, buttoned or tab cuffs; hood optional."
 fur jacket: "Fur, faux fur or shearling pile over the entire garment, not only on the trim."
