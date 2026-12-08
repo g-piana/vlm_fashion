@@ -1,9 +1,10 @@
 # Jacket-specific attributes (RTW, genderless) - loaded on top of _base.yaml for the rtw-jackets config.
 # Drafted 2026-12-03 from Grazia Venneri's RTW Model Details v2 and Finish v3 lists
 # (design doc "Jackets (RTW) - VLM tag design v1"). Every value is the app tag name: no rename needed.
-# Keys defined here override the same keys in _base.yaml for this config only (embellishments).
+# Keys defined here override the same keys in _base.yaml for this config only (embellishments, material).
 # New app tags (approved 2026-12-03, must exist in macro_modeldetails[ready-to-wear] before export):
-#   snap-front, quilted (RTW entry), rib-knit-trim, storm-flap.
+#   snap-front, quilted (RTW entry), rib-knit-trim, storm-flap, half-zip.
+# Material `fur` (2026-12-08) must exist in the app materials before export.
 
 closure:
   type: enum
@@ -44,3 +45,15 @@ embellishments:
      lace-trim, bird-element, butterfly-element, crown-element, dragon-element,
      heart-element, leaf-element, leopard-element, moon-element, skull-element,
      snake-element, star-element, tiger-element]
+
+# Same list as _base.yaml plus `fur` (natural fur, species not identifiable), added 2026-12-08.
+material:
+  type: enum
+  values:
+      [alpaca, angora, camel-hair, cashmere, cotton, hemp, horse-hair, linen,
+      mohair, silk, vicuna, wool, acetate, acrylic, aramid, elastane,
+      faux-leather, nylon, polyester, pvc, rayon, calfskin, crocodile, deerskin,
+      goat, lambskin, leather, lizard, nappa, ostrich, pigskin, pony-hair,
+      shearling, python, suede, astrakhan, chinchilla, fur, faux-fur, fox, kangaroo,
+      lapin, lynx, mink, sable, metal, resin, bamboo, cork, jute, raffia,
+      rubber, straw, wood]

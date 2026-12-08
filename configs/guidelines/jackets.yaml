@@ -30,23 +30,29 @@ _decision_order: |-
   9. Ends at the hip, with bellows (cargo) pockets, a drawstring at the waist or hem, and buttoned or tab
      cuffs (not rib-knit) = field jacket.
   10. Thin, flat, unpadded shell (nylon or polyester type) with a full front opening = windbreaker.
-  11. Shirt-cut jacket with a shirt collar and button front: high-contrast check flannel = lumber;
+  11. Shirt-cut jacket with a shirt collar and a button or snap front: high-contrast check flannel = lumber;
       solid canvas, twill or denim, usually with large patch pockets = work jacket.
   12. Otherwise = other jacket.
-  Tagging notes for jackets: buttons, snaps and zips that close the jacket are closure; standard cuff
-  buttons get no tag; decorative-button only for ornamental buttons beyond those (contrasting rows,
-  oversized, on pocket flaps or epaulettes). Tag every visible pocket type: a breast welt pocket is
-  chest-pocket + welt-pocket; flaps over hip pockets are flap-pocket. A fur-trimmed hood or collar is the embellishment fur. Chenille letters
-  or numbers are patch; metal studs are stud. Decorative zips on pockets, cuffs or shoulders get no tag.
-  one-button, two-button and three-button are used only for single-breasted blazers.
+  Tagging notes for jackets: buttons, snaps and zips that close the jacket are closure (snaps are domes with
+  no buttonhole = snap-front); standard cuff buttons get no tag; decorative-button only for ornamental
+  buttons beyond those (contrasting rows, oversized, on pocket flaps or epaulettes). collar stays empty when
+  the neck is only a hood or a rib-knit band. Tag every visible pocket type: a breast welt pocket is
+  chest-pocket + welt-pocket; a sewn-on pocket with a flap is flap-pocket only. Baffles of a down jacket are
+  the subcategory: do not add quilted. A fur-trimmed hood or collar is the embellishment fur. Chenille letters
+  or numbers are patch; metal studs and rivets are stud. Decorative zips on pockets, cuffs or shoulders get no
+  tag. one-button, two-button and three-button are used only for single-breasted blazers.
+  Colours: on a patterned garment primary_color is the background colour and the pattern's colours go in
+  secondary_colors; multicolor only when no colour dominates. Linings are not tagged.
   Material is the most likely fibre for what the fabric looks like, applied the same way every time:
-  denim, canvas, corduroy or matte woven = cotton; smooth technical or puffer shell with a sheen = nylon (a matte woven shell = cotton); satin face =
-  cotton (finishing satin); tweed, boucle, check flannel, felted wool or smooth suiting = wool; visible
-  knit = wool (finishing knit); smooth leather = leather; napped = suede; suede with woolly pile = shearling;
-  fur pile all over = faux-fur unless real fur is obvious. Leave material empty only when none of these fits.
-  canvas only for heavy fabric with a coarse visible weave. coated only for a visibly glossy, rubbery or
-  waxed surface, never for water resistance alone.
-  Surface fully covered by sequins, beads or feathers: tag the embellishment and leave material empty.
+  denim, canvas, corduroy, check flannel or a matte woven shell = cotton; smooth technical or puffer shell
+  with a sheen = nylon; satin face = polyester (finishing satin); tweed, boucle, felted wool or smooth
+  suiting = wool; visible knit = wool (finishing knit); smooth leather = leather; napped = suede; suede with
+  woolly pile = shearling; natural-looking fur all over = fur (fox, mink or astrakhan only when unmistakable),
+  faux-fur only when it visibly looks synthetic (printed animal pattern, unnatural colours). Surface fully
+  covered by sequins, beads or feathers: tag the embellishment and leave material empty. Otherwise leave
+  material empty only when none of these fits. canvas only for heavy fabric with a coarse visible weave;
+  canvas and denim never together. coated only for a visibly glossy, rubbery or waxed surface, never for
+  water resistance alone.
 
 anorak: "Pullover: the lower front is a closed panel, often with a kangaroo pocket or cargo pockets; a half zip or short placket at the top is normal (closure half-zip); usually a fixed hood and drawcords."
 baseball: "Rib-knit collar, cuffs and hem (often striped), snap-button front; often applied chenille or felt letters and numbers, and sleeves contrasting with the body."
@@ -60,5 +66,5 @@ fur jacket: "Fur, faux fur or shearling pile over the entire garment, not only o
 lumber: "Heavy shirt-cut jacket in high-contrast check flannel (buffalo check, tartan), shirt collar, button front."
 parka: "Long jacket ending below the hip that opens fully from neck to hem, with a hood and a storm flap or covered zip; often a fur-trimmed hood and bellows pockets."
 windbreaker: "Light, flat, unpadded shell with a full front zip or buttons; no rib-knit hem band; hood optional."
-work jacket: "Straight shirt-cut work jacket in solid canvas, twill or denim, point collar, button front, large patch pockets; includes trucker styles."
+work jacket: "Straight shirt-cut work jacket in solid canvas, twill or denim, point collar, button or snap front, large patch pockets; includes trucker styles."
 other jacket: "Any jacket that matches none of the rules above, e.g. a collarless boucle jacket or a cape-like jacket."

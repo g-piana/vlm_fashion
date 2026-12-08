@@ -187,6 +187,8 @@ sleeve_length:
   sleeveless: "No sleeves."
 
 material:
+  # fur is only in the rtw-jackets vocabulary; faux-fur is NOT defined here (it would change the frozen shoes/bags prompts)
+  fur: "Natural fur whose species is not identifiable: dense under-fur, natural tonal variation, skins pieced in strips."
   python: Real python skin. Leather embossed or printed to imitate python is leather with the finishing python-effect.
 
 pattern:
