@@ -14,12 +14,13 @@ _decision_order: |-
   Decide the subcategory by checking these questions IN ORDER; the first one that applies decides.
   Judge the jacket's construction, not how it is styled (worn open, belted, sleeves rolled up).
   1. Fur, faux fur or shearling pile covers the whole outer surface = fur jacket. Fur only on the collar,
-     cuffs or hood trim does not count.
+     cuffs or hood trim does not count, and feathers are not fur (tag feather in embellishments).
   2. Visible baffle quilting (puffed horizontal or vertical channels) across the body = down, at any length.
   3. The lower front, from the waist down, is one closed panel with no zip or buttons (often a pouch
      pocket across it); any zip or placket stops at the chest = anorak.
-  4. Ends above or at the natural waist (extremely cropped) = bolero, open or buttoned.
-  5. Tailored jacket with lapels (notched, peak or shawl) and a buttoned front = blazer.
+  4. Tailored jacket with lapels (notched, peak or shawl) = blazer, at any length (a cropped one also
+     gets cropped).
+  5. Ends above or at the natural waist, without lapels = bolero, open or buttoned up to a stand collar.
   6. Ends clearly below the hip and has a hood or a storm flap over the zip = parka.
   7. Rib-knit cuffs AND a rib-knit hem band: snap-button front, or applied letters or numbers = baseball
      (striped rib-knit and sleeves contrasting with the body are common but not required); otherwise
@@ -32,24 +33,27 @@ _decision_order: |-
   11. Shirt-cut jacket with a shirt collar and button front: high-contrast check flannel = lumber;
       solid canvas, twill or denim, usually with large patch pockets = work jacket.
   12. Otherwise = other jacket.
-  Tagging notes for jackets: buttons, snaps and zips that close the jacket are closure, never the
-  embellishment decorative-button. A fur-trimmed hood or collar is the embellishment fur. Chenille letters
+  Tagging notes for jackets: buttons, snaps and zips that close the jacket are closure; standard cuff
+  buttons get no tag; decorative-button only for ornamental buttons beyond those (contrasting rows,
+  oversized, on pocket flaps or epaulettes). Tag every visible pocket type: a breast welt pocket is
+  chest-pocket + welt-pocket; flaps over hip pockets are flap-pocket. A fur-trimmed hood or collar is the embellishment fur. Chenille letters
   or numbers are patch; metal studs are stud. Decorative zips on pockets, cuffs or shoulders get no tag.
   one-button, two-button and three-button are used only for single-breasted blazers.
   Material is the most likely fibre for what the fabric looks like, applied the same way every time:
-  denim, canvas, corduroy or matte woven = cotton; smooth technical or puffer shell = nylon; satin face =
+  denim, canvas, corduroy or matte woven = cotton; smooth technical or puffer shell with a sheen = nylon (a matte woven shell = cotton); satin face =
   cotton (finishing satin); tweed, boucle, check flannel, felted wool or smooth suiting = wool; visible
   knit = wool (finishing knit); smooth leather = leather; napped = suede; suede with woolly pile = shearling;
   fur pile all over = faux-fur unless real fur is obvious. Leave material empty only when none of these fits.
   canvas only for heavy fabric with a coarse visible weave. coated only for a visibly glossy, rubbery or
   waxed surface, never for water resistance alone.
+  Surface fully covered by sequins, beads or feathers: tag the embellishment and leave material empty.
 
 anorak: "Pullover: the lower front is a closed panel, often with a kangaroo pocket or cargo pockets; a half zip or short placket at the top is normal (closure half-zip); usually a fixed hood and drawcords."
 baseball: "Rib-knit collar, cuffs and hem (often striped), snap-button front; often applied chenille or felt letters and numbers, and sleeves contrasting with the body."
 bomber: "Short jacket with rib-knit cuffs and hem band, zip or plain-button front, no applied letters or numbers, no bellows pockets and no waist drawcord; a hood is allowed."
 biker: "Short, fitted motorcycle jacket: asymmetric zip, or a centre zip with a strap-and-buckle stand collar; leather or waxed canvas, metal hardware."
-blazer: "Tailored jacket with lapels, structured shoulders and a buttoned front, single- or double-breasted, hip length."
-bolero: "Extremely cropped, ending above or at the waist: open front with no closure, or a fitted spencer buttoned up to a stand collar."
+blazer: "Tailored jacket with lapels and structured shoulders, single- or double-breasted or closed by a concealed hook, at any length."
+bolero: "Extremely cropped jacket without lapels, ending above or at the waist: open front with no closure, or a fitted spencer buttoned up to a stand collar."
 down: "Puffy padded jacket with visible baffle quilting; any length. Padding without baffles is not down."
 field jacket: "Military-style hip-length jacket: bellows pockets (two or four), drawstring at waist or hem, buttoned or tab cuffs; hood optional."
 fur jacket: "Fur, faux fur or shearling pile over the entire garment, not only on the trim."

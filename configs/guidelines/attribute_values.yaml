@@ -114,7 +114,7 @@ model_details:
   patch-pocket: "Flat pocket sewn on the outside with no flap."
   rib-knit-trim: "Knitted, visibly ribbed band at the collar, cuffs or hem, usually a different texture from the body (bomber, baseball). Cuffs or hems gathered with elastic in the body fabric are not rib-knit-trim."
   drawstring: "Visible cord with ends or toggles that gathers the waist, hem or hood."
-  welt-pocket: "Slit pocket finished with a narrow welt, including slanted hand pockets at the sides."
+  welt-pocket: "Slit pocket finished with a narrow welt, including slanted hand pockets and zipped slit pockets."
   
 toe_shape:
   apron-toe: Seam or panel across the vamp forming a raised apron over the toe (moccasin-style).
