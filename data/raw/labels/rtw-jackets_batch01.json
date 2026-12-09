@@ -816,7 +816,7 @@
         "trim"
       ],
       "closure": "single-breasted",
-      "collar": "notched-collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "rib-knit-trim",
@@ -1020,7 +1020,7 @@
         "trim"
       ],
       "closure": "snap-front",
-      "collar": "notched-collar",
+      "collar": "mandarin-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "rib-knit-trim",
@@ -1086,7 +1086,7 @@
         "trim"
       ],
       "closure": "snap-front",
-      "collar": "notched-collar",
+      "collar": "mandarin-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "rib-knit-trim",
@@ -1117,7 +1117,7 @@
         "embroidery"
       ],
       "closure": "snap-front",
-      "collar": "collar",
+      "collar": "mandarin-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "rib-knit-trim",
@@ -1148,7 +1148,7 @@
         "embroidery"
       ],
       "closure": "snap-front",
-      "collar": "collar",
+      "collar": "mandarin-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "rib-knit-trim"
@@ -1180,7 +1180,7 @@
       ],
       "pattern": null,
       "closure": "snap-front",
-      "collar": "collar",
+      "collar": "mandarin-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "rib-knit-trim",
@@ -1586,7 +1586,7 @@
       "primary_color": "black",
       "material": "leather",
       "closure": "zip-front",
-      "collar": "mandarin-collar",
+      "collar": "notched-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "cropped",
@@ -1669,7 +1669,7 @@
       "primary_color": "black",
       "material": "leather",
       "closure": "zip-front",
-      "collar": "mandarin-collar",
+      "collar": "notched-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "cropped",
@@ -1827,7 +1827,7 @@
       "primary_color": "black",
       "material": "leather",
       "closure": "zip-front",
-      "collar": "mandarin-collar",
+      "collar": "notched-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "asymmetric",
@@ -1855,7 +1855,7 @@
       "primary_color": "black",
       "material": "leather",
       "closure": "zip-front",
-      "collar": "mandarin-collar",
+      "collar": "notched-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "cropped",
@@ -1883,7 +1883,7 @@
       "primary_color": "black",
       "material": "leather",
       "closure": "zip-front",
-      "collar": "mandarin-collar",
+      "collar": "notched-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "cropped",
@@ -2551,7 +2551,7 @@
       "embellishments": [],
       "pattern": null,
       "closure": "none",
-      "collar": "collar",
+      "collar": "collarless",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "cropped"
@@ -2730,14 +2730,14 @@
     "image": "JACKETS_BOLERO_001_129.webp",
     "category_config": "rtw-jackets",
     "image_type": "product",
-    "description": "A cropped, tailored blazer with a notched collar and long sleeves, crafted from a tartan plaid wool-blend fabric. Features a structured silhouette with a fitted waist and a contrasting satin lining visible at the neckline. The garment ends above the natural waist, characteristic of a bolero-style jacket.",
+    "description": "A cropped, tailored blazer with a mandarin collar and long sleeves, crafted from a tartan plaid wool-blend fabric. Features a structured silhouette with a fitted waist and a contrasting satin lining visible at the neckline. The garment ends above the natural waist, characteristic of a bolero-style jacket.",
     "tags": {
       "subcategory": "bolero",
       "primary_color": "green",
       "material": "wool",
       "pattern": "tartan",
       "closure": "none",
-      "collar": "notched-collar",
+      "collar": "mandarin-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "cropped"
@@ -2802,13 +2802,13 @@
     "image": "JACKETS_BOLERO_001_140.webp",
     "category_config": "rtw-jackets",
     "image_type": "product",
-    "description": "A cropped caramel bolero with an open front, a wide pointed collar and dramatic puffed leg-of-mutton sleeves narrowing to the wrist.",
+    "description": "A cropped caramel bolero with an open front, a wide pointed peak-lapel collar and dramatic puffed leg-of-mutton sleeves narrowing to the wrist.",
     "tags": {
       "subcategory": "bolero",
       "primary_color": "tan",
       "material": "cotton",
       "finishing": [],
-      "collar": "collar",
+      "collar": "peak-lapel",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "cropped"
@@ -2831,7 +2831,7 @@
       "primary_color": "black",
       "material": "wool",
       "closure": "none",
-      "collar": "collar",
+      "collar": "mandarin-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "cropped"
@@ -2878,7 +2878,7 @@
       "material": "cotton",
       "embellishments": [],
       "closure": "none",
-      "collar": "collar",
+      "collar": "mandarin-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "cropped"
@@ -3146,7 +3146,7 @@
       "primary_color": "green",
       "material": "polyester",
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "mandarin-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "rib-knit-trim",
@@ -3220,7 +3220,7 @@
       "primary_color": "olive",
       "material": "cotton",
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "rib-knit-trim",
@@ -3294,7 +3294,7 @@
       "material": "polyester",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "rib-knit-trim",
@@ -3345,7 +3345,7 @@
         "patch"
       ],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "rib-knit-trim"
@@ -3444,7 +3444,7 @@
       "primary_color": "blue",
       "material": "polyester",
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "mandarin-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "rib-knit-trim",
@@ -3526,7 +3526,7 @@
         "patch"
       ],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "rib-knit-trim",
@@ -3610,7 +3610,7 @@
         "satin"
       ],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "collarless",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "rib-knit-trim",
@@ -3781,7 +3781,7 @@
       "material": "polyester",
       "finishing": [],
       "closure": "snap-front",
-      "collar": "collar",
+      "collar": "mandarin-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring"
@@ -3808,7 +3808,7 @@
       "material": "polyester",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "collarless",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "hooded",
@@ -3835,7 +3835,7 @@
       "material": "polyester",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "mandarin-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "hooded",
@@ -3860,7 +3860,7 @@
       "material": "polyester",
       "finishing": [],
       "closure": "snap-front",
-      "collar": "collar",
+      "collar": "collarless",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "hooded",
@@ -3946,7 +3946,7 @@
       "embellishments": [],
       "pattern": "floral-pattern",
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "collarless",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -3991,7 +3991,7 @@
       "material": "polyester",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "model_details": [],
       "category": "jackets",
@@ -4037,7 +4037,7 @@
       "material": "polyester",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "oversized",
@@ -4085,7 +4085,7 @@
       "material": "polyester",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "hooded",
@@ -4110,7 +4110,7 @@
       "material": "polyester",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collarless",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "hooded",
@@ -4141,7 +4141,7 @@
         "welt-pocket"
       ],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "mandarin-collar",
       "sleeve_length": "long-sleeve",
       "embellishments": [],
       "category": "jackets",
@@ -4209,7 +4209,7 @@
         "welt-pocket"
       ],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "category": "jackets",
       "pattern": null,
@@ -4229,7 +4229,7 @@
       "material": "cotton",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -4257,7 +4257,7 @@
       "primary_color": "olive",
       "material": "cotton",
       "closure": "snap-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "epaulette",
@@ -4284,7 +4284,7 @@
       "primary_color": "black",
       "material": "cotton",
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -4315,7 +4315,7 @@
       "primary_color": "olive",
       "material": "cotton",
       "closure": "zip-front",
-      "collar": "mandarin-collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -4346,7 +4346,7 @@
       "embellishments": [],
       "pattern": "camouflage",
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -4379,7 +4379,7 @@
       "primary_color": "olive",
       "material": "cotton",
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "storm-flap",
@@ -4409,7 +4409,7 @@
         "patch"
       ],
       "closure": "snap-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "hooded",
@@ -4437,7 +4437,7 @@
       "material": "cotton",
       "pattern": "camouflage",
       "closure": "snap-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "hooded",
@@ -4472,7 +4472,7 @@
       "primary_color": "olive",
       "material": "cotton",
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -4526,7 +4526,7 @@
       "primary_color": "olive",
       "material": "cotton",
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "storm-flap",
@@ -4554,7 +4554,7 @@
       "primary_color": "grey",
       "material": "cotton",
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -4611,7 +4611,7 @@
       "primary_color": "olive",
       "material": "cotton",
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -4639,7 +4639,7 @@
       "primary_color": "olive",
       "material": "cotton",
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "epaulette",
@@ -4668,7 +4668,7 @@
       "primary_color": "khaki",
       "material": "cotton",
       "closure": "snap-front",
-      "collar": "collar",
+      "collar": "mandarin-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -4695,7 +4695,7 @@
       "primary_color": "olive",
       "material": "cotton",
       "closure": "snap-front",
-      "collar": "mandarin-collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "epaulette",
@@ -4875,7 +4875,7 @@
       "embellishments": [],
       "pattern": null,
       "closure": "none",
-      "collar": "collar",
+      "collar": "collarless",
       "sleeve_length": "long-sleeve",
       "model_details": [],
       "finishing": [],
@@ -5171,7 +5171,7 @@
       "embellishments": [],
       "pattern": null,
       "closure": "none",
-      "collar": "collarless",
+      "collar": "shawl-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "oversized"
@@ -5241,7 +5241,7 @@
         "leather"
       ],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "oversized",
@@ -5290,7 +5290,7 @@
       "primary_color": "black",
       "material": "faux-fur",
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "model_details": [],
       "finishing": [],
@@ -5337,7 +5337,7 @@
       "embellishments": [],
       "pattern": "checks",
       "closure": "single-breasted",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "chest-pocket",
@@ -5364,7 +5364,7 @@
       "embellishments": [],
       "pattern": "checks",
       "closure": "single-breasted",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "chest-pocket",
@@ -5387,7 +5387,7 @@
       ],
       "material": "cotton",
       "closure": "single-breasted",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "hooded",
@@ -5414,7 +5414,7 @@
       "embellishments": [],
       "pattern": "checks",
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "chest-pocket",
@@ -5441,7 +5441,7 @@
       "embellishments": [],
       "pattern": "checks",
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "patch-pocket"
@@ -5464,7 +5464,7 @@
       ],
       "material": "cotton",
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "chest-pocket",
@@ -5492,7 +5492,7 @@
       "material": "wool",
       "pattern": "checks",
       "closure": "single-breasted",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "chest-pocket",
@@ -5518,7 +5518,7 @@
       ],
       "material": "cotton",
       "closure": "snap-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "chest-pocket",
@@ -5546,7 +5546,7 @@
       "embellishments": [],
       "pattern": "checks",
       "closure": "zip-front",
-      "collar": "collarless",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "hooded",
@@ -5573,7 +5573,7 @@
       "embellishments": [],
       "pattern": "checks",
       "closure": "snap-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "hooded",
@@ -5601,7 +5601,7 @@
       "material": "cotton",
       "pattern": "checks",
       "closure": "single-breasted",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "chest-pocket",
@@ -5630,7 +5630,7 @@
       "embellishments": [],
       "pattern": "checks",
       "closure": "single-breasted",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "chest-pocket",
@@ -5658,7 +5658,7 @@
       "embellishments": [],
       "pattern": "checks",
       "closure": "snap-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "chest-pocket",
@@ -5684,7 +5684,7 @@
       "embellishments": [],
       "pattern": "checks",
       "closure": "snap-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "hooded",
@@ -5711,7 +5711,7 @@
       "embellishments": [],
       "pattern": "checks",
       "closure": "single-breasted",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "hooded",
@@ -5739,7 +5739,7 @@
       "material": "cotton",
       "pattern": "checks",
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [],
       "category": "jackets",
@@ -5759,7 +5759,7 @@
       "material": "cotton",
       "pattern": "checks",
       "closure": "single-breasted",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "chest-pocket",
@@ -5790,7 +5790,7 @@
       "embellishments": [],
       "pattern": "checks",
       "closure": "single-breasted",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "chest-pocket",
@@ -5842,7 +5842,7 @@
       "embellishments": [],
       "pattern": "checks",
       "closure": "single-breasted",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "flap-pocket"
@@ -5917,7 +5917,7 @@
       "material": "nylon",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -6020,7 +6020,7 @@
       "material": "nylon",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -6048,7 +6048,7 @@
         "canvas"
       ],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -6100,7 +6100,7 @@
       "material": "nylon",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "mandarin-collar",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -6127,7 +6127,7 @@
       "material": "nylon",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -6155,7 +6155,7 @@
       "material": "nylon",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -6183,7 +6183,7 @@
       "material": "nylon",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -6236,7 +6236,7 @@
       "material": "nylon",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -6295,7 +6295,7 @@
       "material": "nylon",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "fitted",
@@ -6324,7 +6324,7 @@
       "material": "nylon",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -6349,7 +6349,7 @@
       "primary_color": "navy",
       "material": "cotton",
       "closure": "zip-front",
-      "collar": "collarless",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "hooded",
@@ -6375,7 +6375,7 @@
       "material": "nylon",
       "finishing": [],
       "closure": "single-breasted",
-      "collar": "collar",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -6406,7 +6406,7 @@
       "material": "nylon",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "hooded",
@@ -6551,7 +6551,7 @@
       "material": "nylon",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "mandarin-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -6658,7 +6658,7 @@
       "material": "nylon",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "collarless",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "hooded"
@@ -6683,7 +6683,7 @@
       "material": "nylon",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "collarless",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "hooded"
@@ -6733,7 +6733,7 @@
       "material": "nylon",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "collarless",
       "sleeve_length": "long-sleeve",
       "model_details": [],
       "embellishments": [
@@ -6848,7 +6848,7 @@
       ],
       "pattern": "monogram",
       "closure": "snap-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [],
       "finishing": [],
@@ -6897,7 +6897,7 @@
       "material": "nylon",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "collarless",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -6994,7 +6994,7 @@
       ],
       "pattern": "graphic-pattern",
       "category": "jackets",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "secondary_materials": []
     }
   },
@@ -7009,7 +7009,7 @@
       "material": "nylon",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "mandarin-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -7063,7 +7063,7 @@
       "material": "nylon",
       "finishing": [],
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "high-neck",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -7090,7 +7090,7 @@
       "material": "nylon",
       "pattern": "monogram",
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "collarless",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "drawstring",
@@ -7115,7 +7115,7 @@
       "primary_color": "charcoal",
       "material": "cotton",
       "closure": "single-breasted",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "chest-pocket",
@@ -7140,7 +7140,7 @@
       "primary_color": "navy",
       "material": "cotton",
       "closure": "snap-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "contrast-stitching",
@@ -7199,7 +7199,7 @@
       "primary_color": "olive",
       "material": "cotton",
       "closure": "snap-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "flap-pocket",
@@ -7228,7 +7228,7 @@
       "embellishments": [],
       "pattern": null,
       "closure": "snap-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "flap-pocket",
@@ -7251,7 +7251,7 @@
       "primary_color": "khaki",
       "material": "cotton",
       "closure": "single-breasted",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "chest-pocket",
@@ -7278,7 +7278,7 @@
         "shearling"
       ],
       "closure": "snap-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "flap-pocket"
@@ -7304,7 +7304,7 @@
       "primary_color": "tan",
       "material": "cotton",
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "welt-pocket"
@@ -7333,7 +7333,7 @@
       "primary_color": "brown",
       "material": "cotton",
       "closure": "single-breasted",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "contrast-stitching",
@@ -7359,7 +7359,7 @@
       "primary_color": "tan",
       "material": "cotton",
       "closure": "single-breasted",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "chest-pocket",
@@ -7408,7 +7408,7 @@
       "primary_color": "olive",
       "material": "cotton",
       "closure": "snap-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "chest-pocket",
@@ -7437,7 +7437,7 @@
       "primary_color": "tan",
       "material": "cotton",
       "closure": "single-breasted",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "chest-pocket",
@@ -7467,7 +7467,7 @@
       "primary_color": "blue",
       "material": "cotton",
       "closure": "single-breasted",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "chest-pocket",
@@ -7493,7 +7493,7 @@
       "primary_color": "rust",
       "material": "cotton",
       "closure": "single-breasted",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "patch-pocket"
@@ -7546,7 +7546,7 @@
       "primary_color": "blue",
       "material": "cotton",
       "closure": "single-breasted",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "chest-pocket",
@@ -7570,7 +7570,7 @@
       "primary_color": "grey",
       "material": "cotton",
       "closure": "snap-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "flap-pocket",
@@ -7601,7 +7601,7 @@
       "primary_color": "tan",
       "material": "cotton",
       "closure": "zip-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "flap-pocket"
@@ -7630,7 +7630,7 @@
         "logo"
       ],
       "closure": "snap-front",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "rib-knit-trim",
@@ -7662,7 +7662,7 @@
         "patch"
       ],
       "closure": "single-breasted",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "flap-pocket",
@@ -7689,7 +7689,7 @@
       "primary_color": "olive",
       "material": "cotton",
       "closure": "single-breasted",
-      "collar": "collar",
+      "collar": "shirt-collar",
       "sleeve_length": "long-sleeve",
       "model_details": [
         "chest-pocket",

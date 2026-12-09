@@ -13,8 +13,8 @@ closure:
 
 collar:
   type: enum
-  values: [notched-collar, peak-lapel, shawl-collar, mandarin-collar, collar, high-neck, collarless]
-  app: {field: mod_details}
+  values: [notched-collar, peak-lapel, shawl-collar, shirt-collar, mandarin-collar, high-neck, collarless]
+  app: {field: mod_details, rename: {shirt-collar: collar}}
 
 sleeve_length:
   type: enum

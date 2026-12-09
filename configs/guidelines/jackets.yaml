@@ -53,6 +53,8 @@ _decision_order: |-
   material empty only when none of these fits. canvas only for heavy fabric with a coarse visible weave;
   canvas and denim never together. coated only for a visibly glossy, rubbery or waxed surface, never for
   water resistance alone. A sheen alone is never a finishing: puffer and technical shells get material nylon and no finishing.
+  Collar: check lapels first, then fold-over collar, then stand height (short is mandarin, tall is high-neck), otherwise collarless; ignore the hood and fur trim.
+  Judge the collar as it appears. A stand or collar that is visible counts even if the jacket is unzipped; never imagine it closed. If no separate stand or collar is visible at all, use collarless.
 
 anorak: "Pullover: the lower front is a closed panel, often with a kangaroo pocket or cargo pockets; a half zip or short placket at the top is normal (closure half-zip); usually a fixed hood and drawcords."
 baseball: "Rib-knit collar, cuffs and hem (often striped), snap-button front; often applied chenille or felt letters and numbers, and sleeves contrasting with the body."
