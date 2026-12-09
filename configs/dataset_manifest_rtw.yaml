@@ -3,10 +3,10 @@
 # men's and women's images together; labels need no `gender` (optional, checked only if present).
 # Add a batch here only after review + copy into data/raw/labels (runbook section 4).
 
-batches: []
-  # - name: rtw-jackets_batch01
-  #   labels: data/raw/labels/rtw-jackets_batch01.json
-  #   images_dir: data/raw/images/rtw-jackets_batch01
+batches:
+  - name: rtw-jackets_batch01
+    labels: data/raw/labels/rtw-jackets_batch01.json
+    images_dir: data/raw/images/rtw-jackets_batch01
 
 splits:
   val_ratio: 0.10
