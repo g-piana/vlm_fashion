@@ -1,0 +1,1376 @@
+[
+ {
+  "image": "JACKETS_ANORAK_001_030.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A black, long-sleeved anorak-style jacket with a half-zip front and attached hood. The exterior is a smooth, water-resistant shell fabric with reflective trim along the shoulders and hem, while the interior lining is a contrasting grey fleece. The silhouette is relaxed and slightly oversized, with a straight hem and no visible pockets or embellishments.",
+  "tags": {
+   "subcategory": "anorak",
+   "primary_color": "black",
+   "material": "nylon",
+   "finishing": [],
+   "closure": "half-zip",
+   "collar": null,
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "drawstring",
+    "hooded"
+   ],
+   "embellishments": [],
+   "pattern": null,
+   "secondary_colors": [
+    "grey"
+   ],
+   "category": "jackets",
+   "secondary_materials": []
+  }
+ },
+ {
+  "image": "JACKETS_ANORAK_001_049.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A beige, lightweight shell jacket with a hood and a short front placket, featuring a contrasting blue interior lining and a small rectangular patch on the chest. The garment has a relaxed, slightly oversized silhouette with long sleeves and a drawstring at the hem for adjustability. The fabric appears smooth and water-resistant, typical of a windbreaker or anorak style.",
+  "tags": {
+   "subcategory": "anorak",
+   "primary_color": "beige",
+   "material": "nylon",
+   "finishing": [],
+   "closure": null,
+   "collar": null,
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "drawstring",
+    "hooded",
+    "kangaroo-pocket"
+   ],
+   "embellishments": [
+    "logo"
+   ],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": []
+  }
+ },
+ {
+  "image": "JACKETS_ANORAK_001_078.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A cream-colored, hip-length anorak-style jacket with a hooded, zip-front neckline and a drawstring at the waist. Constructed from a smooth, coated fabric with two flap pockets at the hips and a single chest pocket, featuring a relaxed, oversized silhouette. The design includes a subtle contrast-stitching detail along the seams.",
+  "tags": {
+   "subcategory": "anorak",
+   "primary_color": null,
+   "material": "cotton",
+   "finishing": [],
+   "closure": null,
+   "collar": null,
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "oversized",
+    "drawstring",
+    "hooded",
+    "flap-pocket",
+    "kangaroo-pocket"
+   ],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_ANORAK_001_088.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A dark grey, structured, long-sleeved anorak jacket with a hood and a single-breasted closure. The garment features a smooth, coated finish with a subtle sheen, a chest pocket with a flap, and a storm-flap over the central zip. The hem and cuffs appear to be rib-knit-trimmed for a snug fit.",
+  "tags": {
+   "subcategory": "anorak",
+   "primary_color": "grey",
+   "material": "nylon",
+   "finishing": [],
+   "closure": null,
+   "collar": null,
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "hooded",
+    "flap-pocket"
+   ],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_BASEBALL_001_021.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A classic varsity-style baseball jacket in vibrant red satin, featuring a stand-up collar, rib-knit trim at the collar, cuffs, and hem, and a central button closure. The garment is adorned with a large white embroidered logo on the chest and contrasting white stripes on the sleeves and hem. The interior lining is visible at the collar, showing a blue inner panel.",
+  "tags": {
+   "subcategory": "baseball",
+   "primary_color": "red",
+   "secondary_colors": [
+    "white"
+   ],
+   "material": "polyester",
+   "closure": "snap-front",
+   "collar": null,
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "rib-knit-trim",
+    "welt-pocket"
+   ],
+   "embellishments": [
+    "logo",
+    "patch"
+   ],
+   "category": "jackets",
+   "finishing": [
+    "satin"
+   ],
+   "pattern": null,
+   "secondary_materials": []
+  }
+ },
+ {
+  "image": "JACKETS_BASEBALL_001_050.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A navy blue corduroy varsity-style baseball jacket with a notched collar, single-breasted button closure, and two large flap pockets. Features a large embroidered \"P\" logo on the chest, white contrast stitching along the pocket edges, and white rib-knit trim at the hem and cuffs. The jacket has a classic, structured silhouette with a slightly cropped hem.",
+  "tags": {
+   "subcategory": "baseball",
+   "primary_color": "blue",
+   "material": "cotton",
+   "embellishments": [
+    "logo",
+    "patch",
+    "trim"
+   ],
+   "closure": "single-breasted",
+   "collar": "shirt-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "rib-knit-trim",
+    "patch-pocket"
+   ],
+   "finishing": [
+    "corduroy"
+   ],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": []
+  }
+ },
+ {
+  "image": "JACKETS_BASEBALL_001_073.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A classic varsity-style baseball jacket with a brown body and cream-colored sleeves, featuring rib-knit trim at the collar, cuffs, and hem. The front is secured with a snap-button front closure and adorned with a large applied GE letter. It includes two vertical welt pockets and a rib-knit-trimmed hem with a contrasting stripe detail.",
+  "tags": {
+   "subcategory": "baseball",
+   "primary_color": "brown",
+   "secondary_colors": [
+    "ivory"
+   ],
+   "material": "cotton",
+   "embellishments": [
+    "patch",
+    "trim"
+   ],
+   "closure": "snap-front",
+   "collar": null,
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "rib-knit-trim",
+    "welt-pocket"
+   ],
+   "finishing": [],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_materials": []
+  }
+ },
+ {
+  "image": "JACKETS_BASEBALL_001_243.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A classic black varsity-style baseball jacket with contrasting black leather sleeves and rib-knit trim at the collar, cuffs, and hem. The body is constructed from a textured wool-blend material, featuring a prominent white \"NY\" logo on the chest. The jacket has a snap-front closure with silver-toned buttons and two slanted welt pockets with leather trim.",
+  "tags": {
+   "subcategory": "baseball",
+   "primary_color": "black",
+   "secondary_colors": [
+    "white"
+   ],
+   "material": "wool",
+   "secondary_materials": [
+    "faux-leather"
+   ],
+   "embellishments": [
+    "patch",
+    "trim"
+   ],
+   "pattern": null,
+   "closure": "snap-front",
+   "collar": "mandarin-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "rib-knit-trim",
+    "welt-pocket"
+   ],
+   "finishing": [],
+   "category": "jackets"
+  }
+ },
+ {
+  "image": "JACKETS_BIKER_001_142.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A classic black leather biker jacket with a notched collar, asymmetrical diagonal zip front, and a central metal buckle belt. It features snap-buttoned chest pockets, a storm-flap over the main zip, and metal hardware accents. The structured shoulders and cropped hem define its motorcycle jacket silhouette.",
+  "tags": {
+   "subcategory": "biker",
+   "primary_color": "black",
+   "material": "leather",
+   "closure": "zip-front",
+   "collar": "notched-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "asymmetric",
+    "belted",
+    "epaulette",
+    "chest-pocket",
+    "flap-pocket",
+    "welt-pocket"
+   ],
+   "embellishments": [],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "finishing": []
+  }
+ },
+ {
+  "image": "JACKETS_BIKER_001_146.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A structured, cropped brown leather jacket with a  notched  collar, diagonal asymmetrical zip front, and a self-belt with a decorative buckle. The garment features epaulette straps on the shoulders and two vertical welt pockets, with a contrasting dark green quilted lining visible at the collar.",
+  "tags": {
+   "subcategory": "biker",
+   "primary_color": "brown",
+   "material": "leather",
+   "closure": "zip-front",
+   "collar": "notched-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "asymmetric",
+    "belted",
+    "epaulette",
+    "welt-pocket"
+   ],
+   "embellishments": [],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "finishing": []
+  }
+ },
+ {
+  "image": "JACKETS_BIKER_001_168.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A structured black leather jacket with a stand-up collar and central zip-front closure. The sleeves feature prominent ribbed, quilted detailing, and the body includes two chest zip pockets and two lower zip pockets. The silhouette is fitted with defined shoulders and a cropped hemline.",
+  "tags": {
+   "subcategory": "biker",
+   "primary_color": "black",
+   "material": "leather",
+   "closure": "zip-front",
+   "collar": "mandarin-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "cropped",
+    "fitted",
+    "asymmetric",
+    "chest-pocket",
+    "welt-pocket"
+   ],
+   "finishing": [],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_BIKER_001_189.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A cropped, fitted leather biker jacket with a notched  collar, asymmetrical diagonal zip front, and metal hardware. The sleeves feature vertical ribbed paneling, and the waist is cinched with two belt loops and metal buckles. The dark brown leather has a distressed, worn-in finish.",
+  "tags": {
+   "subcategory": "biker",
+   "primary_color": "black",
+   "material": "leather",
+   "closure": "zip-front",
+   "collar": "notched-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "cropped",
+    "fitted",
+    "asymmetric",
+    "belted",
+    "welt-pocket"
+   ],
+   "finishing": [],
+   "embellishments": [],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": []
+  }
+ },
+ {
+  "image": "JACKETS_BLAZER_001_001.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A single-breasted beige blazer with notched lapels and a two-button front, in jacquard with an interlocking brown monogram. It has flap pockets at the hips and dark contrasting buttons",
+  "tags": {
+   "subcategory": "blazer",
+   "primary_color": "beige",
+   "material": "cotton",
+   "pattern": "monogram",
+   "closure": "single-breasted",
+   "collar": "notched-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "two-button",
+    "flap-pocket"
+   ],
+   "finishing": [
+    "jacquard"
+   ],
+   "category": "jackets",
+   "secondary_colors": [
+    "brown"
+   ],
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_BLAZER_001_605.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A tailored, single-breasted blazer in a muted grey-green hue, featuring notched lapels, a single-button closure, and two flap pockets at the hips. The fabric appears to be a textured wool or wool-blend with a subtle herringbone weave, and the interior is lined with a light satin.",
+  "tags": {
+   "subcategory": "blazer",
+   "primary_color": "grey",
+   "material": "wool",
+   "closure": "single-breasted",
+   "collar": "notched-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "two-button",
+    "chest-pocket",
+    "flap-pocket",
+    "welt-pocket"
+   ],
+   "finishing": [],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_BLAZER_001_643.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A structured, single-breasted blazer in a textured brown tweed fabric, featuring notched lapels, two functional buttons, and two flap pockets at the hips. The garment has a classic tailored silhouette with a straight hem ending at the hip, and the interior lining is a contrasting dark brown.",
+  "tags": {
+   "subcategory": "blazer",
+   "primary_color": "brown",
+   "material": "wool",
+   "closure": "single-breasted",
+   "collar": "notched-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "two-button",
+    "patch-pocket"
+   ],
+   "category": "jackets",
+   "finishing": [
+    "tweed"
+   ],
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_BOLERO_001_108.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A cropped, structured bolero jacket in solid black, featuring a mandarin collar and a short, open front with no closure. The silhouette is tailored with a fitted bodice and long sleeves, ending above the waist. The fabric appears to be a smooth, matte woven material with a slight sheen, possibly a fine twill or crepe.",
+  "tags": {
+   "subcategory": "bolero",
+   "primary_color": "black",
+   "material": "cotton",
+   "closure": "none",
+   "collar": "mandarin-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "cropped"
+   ],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "embellishments": [],
+   "finishing": []
+  }
+ },
+ {
+  "image": "JACKETS_BOLERO_001_116.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A cropped, long-sleeved jacket with a high collar and open front, featuring a vibrant, abstract marbled print. The fabric appears to be a textured, possibly woven or jacquard material with a slightly nubby surface. The silhouette is fitted at the waist, ending above the natural waistline, with a subtle asymmetrical hemline.",
+  "tags": {
+   "subcategory": "bolero",
+   "primary_color": "multicolor",
+   "material": "cotton",
+   "embellishments": [],
+   "pattern": "graphic-pattern",
+   "closure": "none",
+   "collar": "mandarin-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "cropped"
+   ],
+   "category": "jackets",
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "finishing": []
+  }
+ },
+ {
+  "image": "JACKETS_BOLERO_001_129.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A cropped, tailored blazer with a mandarin collar and long sleeves, crafted from a tartan plaid wool-blend fabric. Features a structured silhouette with a fitted waist and a contrasting satin lining visible at the neckline. The garment ends above the natural waist, characteristic of a bolero-style jacket.",
+  "tags": {
+   "subcategory": "bolero",
+   "primary_color": "green",
+   "material": "wool",
+   "pattern": "tartan",
+   "closure": "none",
+   "collar": "mandarin-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "cropped"
+   ],
+   "finishing": [],
+   "category": "jackets",
+   "secondary_colors": [
+    "blue"
+   ],
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_BOLERO_001_140.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A cropped caramel bolero with an open front, a wide pointed peak-lapel collar and dramatic puffed leg-of-mutton sleeves narrowing to the wrist.",
+  "tags": {
+   "subcategory": "bolero",
+   "primary_color": "tan",
+   "material": "cotton",
+   "finishing": [],
+   "collar": "peak-lapel",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "cropped"
+   ],
+   "closure": "none",
+   "embellishments": [],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": []
+  }
+ },
+ {
+  "image": "JACKETS_BOLERO_001_204.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A cropped pale-blue blazer with peak lapels, structured shoulders and long sleeves, closing at the front with a concealed hook.",
+  "tags": {
+   "subcategory": "blazer",
+   "primary_color": "sky-blue",
+   "material": "wool",
+   "closure": null,
+   "collar": "peak-lapel",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "cropped"
+   ],
+   "finishing": [],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_BOMBER_001_062.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A cropped, fitted bomber jacket in a muted taupe hue, constructed from a smooth, lightweight nylon shell with a rib-knit trim at the stand collar, cuffs, and hem. Features a full-length central zip-front closure and a tailored silhouette ending at the hip.",
+  "tags": {
+   "subcategory": "bomber",
+   "primary_color": "taupe",
+   "material": "polyester",
+   "closure": "zip-front",
+   "collar": null,
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "rib-knit-trim"
+   ],
+   "finishing": [],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_BOMBER_001_084.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A cropped, black nylon bomber jacket with a stand-up collar, rib-knit cuffs and hem, and a central front zipper. The body features two side welt pockets and a small zippered pocket on the left sleeve. The silhouette is fitted through the torso with a slightly flared hem.",
+  "tags": {
+   "subcategory": "bomber",
+   "primary_color": "black",
+   "material": "polyester",
+   "closure": "zip-front",
+   "collar": "mandarin-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "rib-knit-trim"
+   ],
+   "finishing": [
+    "satin"
+   ],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_BOMBER_001_087.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A classic olive green bomber jacket with a rib-knit collar, cuffs, and hem, featuring a full-length front zipper, two flap pockets at the hips, and a zippered sleeve pocket. The jacket has a structured, tailored silhouette with a stand-up collar and a contrasting orange lining visible at the neckline.",
+  "tags": {
+   "subcategory": "bomber",
+   "primary_color": "green",
+   "material": "polyester",
+   "closure": "zip-front",
+   "collar": "mandarin-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "rib-knit-trim",
+    "flap-pocket",
+    "welt-pocket"
+   ],
+   "finishing": [],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_BOMBER_001_194.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A black bomber jacket with a rib-knit collar, cuffs and hem, featuring a full front zipper closure and multiple embroidered patches on the chest and sleeves. The jacket has a structured, tailored silhouette with a stand-up collar and a rib-knit-trimmed hem band. The material appears to be a smooth, lightweight nylon or polyester shell with a slight sheen, and the construction includes flap pockets on the chest and a yellow inner lining visible at the collar.",
+  "tags": {
+   "subcategory": "bomber",
+   "primary_color": "black",
+   "material": "polyester",
+   "closure": "zip-front",
+   "collar": null,
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "rib-knit-trim",
+    "flap-pocket",
+    "welt-pocket"
+   ],
+   "embellishments": [
+    "patch"
+   ],
+   "pattern": null,
+   "category": "jackets",
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "finishing": []
+  }
+ },
+ {
+  "image": "JACKETS_DOWN_001_005.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A structured, puffer-style jacket in a muted blue hue, featuring a full-length central zip closure and an attached hood with integrated goggles. The garment is constructed with horizontal baffles creating a quilted, padded silhouette, and includes two front welt pockets. The fabric appears to be a smooth, lightweight synthetic shell with a subtle crinkled texture.",
+  "tags": {
+   "subcategory": "down",
+   "primary_color": "sky-blue",
+   "material": "nylon",
+   "finishing": [],
+   "closure": "zip-front",
+   "collar": null,
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "hooded",
+    "welt-pocket"
+   ],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_DOWN_001_042.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A structured, puffy down jacket in dark charcoal grey with a glossy, coated finish. Features a full-length zip-front closure, a stand-up collar with cream-colored trim, and two zippered chest pockets. The body is constructed with horizontal baffles and a rib-knit-trim hem and cuffs. A small embroidered logo patch is visible on the left chest.",
+  "tags": {
+   "subcategory": "down",
+   "primary_color": "black",
+   "material": "polyester",
+   "finishing": [],
+   "closure": "zip-front",
+   "collar": "mandarin-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "patch-pocket",
+    "welt-pocket"
+   ],
+   "embellishments": [
+    "logo"
+   ],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": []
+  }
+ },
+ {
+  "image": "JACKETS_DOWN_001_050.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A black, quilted down jacket with a hood and full-length front zipper. The body features a distinctive hexagonal quilting pattern and a circular embroidered logo on the left chest. The material has a glossy, satin-like finish, and the jacket includes two front kangaroo-style pockets.",
+  "tags": {
+   "subcategory": "down",
+   "primary_color": "black",
+   "material": "polyester",
+   "finishing": [],
+   "model_details": [
+    "hooded",
+    "welt-pocket"
+   ],
+   "closure": "zip-front",
+   "collar": "collarless",
+   "sleeve_length": "long-sleeve",
+   "embellishments": [
+    "patch"
+   ],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": []
+  }
+ },
+ {
+  "image": "JACKETS_DOWN_001_728.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A black, full-length puffer jacket with a glossy satin finish and visible horizontal baffled quilting. It features a central zip-front closure, a hood with snap-buttoned epaulette-style tabs, and two zippered chest pockets. The sleeves and hem are finished with ribbed knit trim, and a brand patch is visible on the left sleeve.",
+  "tags": {
+   "subcategory": "down",
+   "primary_color": "black",
+   "material": "nylon",
+   "finishing": [],
+   "model_details": [
+    "hooded",
+    "patch-pocket",
+    "welt-pocket"
+   ],
+   "closure": "zip-front",
+   "collar": "mandarin-collar",
+   "sleeve_length": "long-sleeve",
+   "embellishments": [],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": []
+  }
+ },
+ {
+  "image": "JACKETS_FIELD_JACKET_001_023.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A navy field jacket with a stand collar, a centre zip under a snap placket, four bellowed flap pockets with snaps, snap epaulettes and a drawstring waist, in a matte cotton shell.",
+  "tags": {
+   "subcategory": "field jacket",
+   "primary_color": "navy",
+   "material": "cotton",
+   "finishing": [],
+   "closure": "zip-front",
+   "collar": "shirt-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "drawstring",
+    "hooded",
+    "epaulette",
+    "storm-flap",
+    "cargo-pocket",
+    "chest-pocket",
+    "flap-pocket"
+   ],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_FIELD_JACKET_001_036.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A black, hip-length field jacket with a drawstring waist and multiple flap pockets, featuring a fleece-lined interior and a stand-up collar. Constructed from a durable canvas-like fabric with visible stitching and metal hardware, it has a utilitarian silhouette with a slightly oversized fit and a storm-flap over the main zip.",
+  "tags": {
+   "subcategory": "field jacket",
+   "primary_color": "black",
+   "material": "cotton",
+   "closure": "zip-front",
+   "collar": "shirt-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "drawstring",
+    "storm-flap",
+    "cargo-pocket",
+    "chest-pocket",
+    "flap-pocket"
+   ],
+   "finishing": [
+    "canvas"
+   ],
+   "embellishments": [
+    "patch"
+   ],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": []
+  }
+ },
+ {
+  "image": "JACKETS_FIELD_JACKET_001_041.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A classic field jacket in olive green cotton twill, featuring a stand-up collar, two chest flap pockets, two lower patch pockets, and a drawstring at the hem for adjustable fit. The garment has a relaxed, utilitarian silhouette with a buttoned front closure and epaulette straps on the shoulders.",
+  "tags": {
+   "subcategory": "field jacket",
+   "primary_color": "olive",
+   "material": "cotton",
+   "closure": "zip-front",
+   "collar": "shirt-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "drawstring",
+    "epaulette",
+    "storm-flap",
+    "chest-pocket",
+    "flap-pocket",
+    "kangaroo-pocket",
+    "patch-pocket"
+   ],
+   "finishing": [],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_FIELD_JACKET_001_138.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A structured, hip-length field jacket in navy blue, featuring a stand collar, two chest flap pockets, and two large lower patch pockets. Constructed from a smooth, coated fabric with a subtle sheen, it includes a drawstring at the waist for a tailored fit and buttoned cuffs. The silhouette is straight-cut with a slightly cropped hem, offering a utilitarian yet refined military-inspired aesthetic.",
+  "tags": {
+   "subcategory": "field jacket",
+   "primary_color": "navy",
+   "material": "nylon",
+   "finishing": [],
+   "closure": null,
+   "collar": "mandarin-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "storm-flap",
+    "chest-pocket",
+    "flap-pocket",
+    "patch-pocket"
+   ],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_FUR_JACKET_001_088.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A cropped, fluffy faux-fur jacket with a shaggy, voluminous texture and a relaxed, oversized silhouette. The garment features a collarless neckline. The material is a dense, light beige faux-fur with a soft, matted appearance, giving it a luxurious, winter-ready look.",
+  "tags": {
+   "subcategory": "fur jacket",
+   "primary_color": "beige",
+   "material": "fur",
+   "embellishments": [],
+   "pattern": null,
+   "closure": "none",
+   "collar": "collarless",
+   "sleeve_length": "long-sleeve",
+   "model_details": [],
+   "finishing": [],
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "category": "jackets"
+  }
+ },
+ {
+  "image": "JACKETS_FUR_JACKET_001_104.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A cropped, fitted jacket with a voluminous, dark grey faux-fur collar and body with taupe tips, featuring a structured, buttoned front closure and contrasting black leather trim at the cuffs and hem. The garment has a high collar, a defined waistline, and a luxurious, textured finish.",
+  "tags": {
+   "subcategory": "fur jacket",
+   "primary_color": "black",
+   "material": "faux-fur",
+   "embellishments": [],
+   "closure": "single-breasted",
+   "collar": "high-neck",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "cropped",
+    "fitted"
+   ],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [
+    "taupe"
+   ],
+   "secondary_materials": [],
+   "finishing": []
+  }
+ },
+ {
+  "image": "JACKETS_FUR_JACKET_001_124.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A voluminous, oversized white fur jacket with a plush, shaggy texture and a cropped silhouette. The garment features a collarless neckline and appears to be unstructured, falling loosely from the shoulders. The fur coverage is dense and extends to the hem, creating a luxurious, cloud-like effect.",
+  "tags": {
+   "subcategory": "fur jacket",
+   "primary_color": "white",
+   "material": "fox",
+   "embellishments": [],
+   "pattern": null,
+   "closure": "none",
+   "collar": "shawl-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "oversized"
+   ],
+   "finishing": [],
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "category": "jackets"
+  }
+ },
+ {
+  "image": "JACKETS_FUR_JACKET_001_142.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A cropped, fitted fur jacket in black shearling with a stand-up collar and rib-knit trim at the cuffs and hem. Features a full-length central zip closure and two flap pockets at the waist. The plush, dense pile texture is consistent across the entire garment, including the collar.",
+  "tags": {
+   "subcategory": "fur jacket",
+   "primary_color": "black",
+   "material": "shearling",
+   "closure": "zip-front",
+   "collar": "mandarin-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "cropped",
+    "welt-pocket"
+   ],
+   "finishing": [],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_LUMBER_001_026.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A long-sleeved, button-front lumber jacket in a green and black plaid pattern, featuring a collar, two flap pockets at the hips, and a zippered front closure. The interior is lined with a light-colored fleece for warmth, and the jacket has a relaxed, slightly oversized silhouette with buttoned cuffs.",
+  "tags": {
+   "subcategory": "lumber",
+   "primary_color": "green",
+   "material": "cotton",
+   "embellishments": [],
+   "pattern": "checks",
+   "closure": "zip-front",
+   "collar": "shirt-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "chest-pocket",
+    "welt-pocket"
+   ],
+   "finishing": [],
+   "category": "jackets",
+   "secondary_colors": [],
+   "secondary_materials": []
+  }
+ },
+ {
+  "image": "JACKETS_LUMBER_001_030.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A classic lumber jacket in a bold red and black plaid pattern, featuring a buttoned front closure, a stand-up collar, and two chest patch pockets. The garment is constructed with a soft, fleece-lined interior and a visible zippered placket, offering warmth and a rugged, utilitarian silhouette.",
+  "tags": {
+   "subcategory": "lumber",
+   "primary_color": "red",
+   "secondary_colors": [
+    "black"
+   ],
+   "material": "cotton",
+   "embellishments": [],
+   "pattern": "checks",
+   "closure": "zip-front",
+   "collar": "shirt-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "patch-pocket"
+   ],
+   "finishing": [],
+   "category": "jackets",
+   "secondary_materials": []
+  }
+ },
+ {
+  "image": "JACKETS_LUMBER_001_034.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A long-sleeved, button-front  lumberjacket in a brown and black buffalo check pattern, featuring a collar, two chest flap pockets, and a zip-front closure. The garment has a fleece-lined interior and a relaxed, straight-cut silhouette with a hem ending at the hip. The fabric appears to be a sturdy cotton twill or canvas with a slightly textured finish.",
+  "tags": {
+   "subcategory": "lumber",
+   "primary_color": "brown",
+   "secondary_colors": [
+    "black"
+   ],
+   "material": "cotton",
+   "closure": "zip-front",
+   "collar": "shirt-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "chest-pocket",
+    "flap-pocket",
+    "welt-pocket"
+   ],
+   "finishing": [],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_LUMBER_001_040.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A classic  lumber jacket in a dark charcoal and black plaid pattern, featuring a button-front closure, a pointed collar, and large patch pockets on the chest. Constructed from a sturdy, solid canvas-like material, it has a straight, shirt-cut silhouette with long sleeves and a relaxed, workwear-inspired fit.",
+  "tags": {
+   "subcategory": "lumber",
+   "primary_color": "black",
+   "secondary_colors": [
+    "grey"
+   ],
+   "material": "cotton",
+   "closure": "snap-front",
+   "collar": "shirt-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "chest-pocket",
+    "flap-pocket"
+   ],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_materials": [],
+   "embellishments": [],
+   "finishing": []
+  }
+ },
+ {
+  "image": "JACKETS_PARKA_001_040.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A mid-length, hooded parka in a soft pink hue, constructed from a smooth, coated fabric with a subtle sheen. Features a full-length central zip, adjustable drawstrings at the waist and hem, and multiple zippered pockets including a kangaroo-style front pocket. The interior lining is a contrasting beige tone, and the cuffs and hem are finished with black trim.",
+  "tags": {
+   "subcategory": "parka",
+   "primary_color": "pink",
+   "material": "nylon",
+   "finishing": [],
+   "closure": "zip-front",
+   "collar": "high-neck",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "drawstring",
+    "hooded",
+    "chest-pocket",
+    "welt-pocket"
+   ],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_PARKA_001_052.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A mid-length, hooded parka in charcoal grey, constructed from a smooth, coated synthetic fabric with a storm flap over the main zip. Features a drawstring at the waist, multiple zippered pockets, and a contrasting tan inner lining. The jacket has a straight cut with a slightly curved hem and is accented with branded zipper pulls and a small embroidered logo on the left chest.",
+  "tags": {
+   "subcategory": "parka",
+   "primary_color": "charcoal",
+   "material": "nylon",
+   "finishing": [],
+   "closure": "zip-front",
+   "collar": "high-neck",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "drawstring",
+    "hooded",
+    "chest-pocket",
+    "welt-pocket"
+   ],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_PARKA_001_115.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A structured, hip-length parka in a muted brown tone, featuring a fur-trimmed hood, a central zip-front closure with a storm flap, and multiple flap pockets. Constructed from a durable, coated fabric with a drawstring at the waist and rib-knit cuffs, it has a tailored silhouette with defined shoulders and a slightly cropped hem.",
+  "tags": {
+   "subcategory": "parka",
+   "primary_color": "brown",
+   "material": "nylon",
+   "finishing": [],
+   "closure": "zip-front",
+   "collar": "high-neck",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "drawstring",
+    "hooded",
+    "storm-flap",
+    "cargo-pocket",
+    "flap-pocket",
+    "patch-pocket"
+   ],
+   "embellishments": [
+    "fur"
+   ],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [
+    "beige"
+   ],
+   "secondary_materials": []
+  }
+ },
+ {
+  "image": "JACKETS_WIND_BREAKER_001_022.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A navy windbreaker with a full-length front zipper and attached hood, featuring a bold horizontal stripe pattern across the torso in teal, red, cream, yellow, and navy. Constructed from a lightweight, crinkled nylon shell with a drawstring at the hem for a tailored fit. The garment has a classic sporty silhouette with ribbed cuffs and a small brand patch on the left chest.",
+  "tags": {
+   "subcategory": "windbreaker",
+   "primary_color": "navy",
+   "secondary_colors": [
+    "teal",
+    "yellow",
+    "red"
+   ],
+   "material": "nylon",
+   "finishing": [],
+   "closure": "zip-front",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "drawstring",
+    "hooded"
+   ],
+   "embellishments": [
+    "logo"
+   ],
+   "pattern": "stripes",
+   "category": "jackets",
+   "collar": null,
+   "secondary_materials": []
+  }
+ },
+ {
+  "image": "JACKETS_WIND_BREAKER_001_089.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A cropped, hooded windbreaker with a beige base featuring a repeating GG monogram print. The jacket has a full-length central zipper with a distinctive red and green vertical stripe detail, and is accented with large yellow \"FAKE\" lettering across the chest. The sleeves are finished with elasticated cuffs, and the garment includes two front flap pockets.",
+  "tags": {
+   "subcategory": "windbreaker",
+   "primary_color": "beige",
+   "material": "nylon",
+   "embellishments": [],
+   "pattern": "monogram",
+   "closure": "zip-front",
+   "collar": "collarless",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "hooded",
+    "flap-pocket"
+   ],
+   "finishing": [],
+   "category": "jackets",
+   "secondary_colors": [
+    "green",
+    "red"
+   ],
+   "secondary_materials": []
+  }
+ },
+ {
+  "image": "JACKETS_WIND_BREAKER_001_162.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A black, lightweight shell jacket with a full-length front zipper and a detachable hood lined in red fabric. The garment features a drawstring at the hem for adjustable fit and two front welt pockets. Constructed from a smooth, coated synthetic fabric with a subtle sheen, it has rib-knit trim at the cuffs and hem, and a blue inner lining visible at the collar.",
+  "tags": {
+   "subcategory": "windbreaker",
+   "primary_color": "black",
+   "material": "nylon",
+   "finishing": [],
+   "closure": "zip-front",
+   "collar": "collarless",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "drawstring",
+    "hooded",
+    "welt-pocket"
+   ],
+   "embellishments": [],
+   "pattern": null,
+   "secondary_colors": [
+    "blue",
+    "red"
+   ],
+   "category": "jackets",
+   "secondary_materials": []
+  }
+ },
+ {
+  "image": "JACKETS_WIND_BREAKER_001_285.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A color-blocked, hooded parka-style jacket featuring a vibrant patchwork of purple, blue, green, and yellow panels, all adorned with a repeating GG monogram print. The garment has a drawstring waist, a single-breasted closure with one button, and a hood with a contrasting green and brown panel. The fabric appears to be a coated or treated canvas with a printed pattern.",
+  "tags": {
+   "subcategory": "parka",
+   "primary_color": "purple",
+   "secondary_colors": [
+    "blue",
+    "green",
+    "yellow"
+   ],
+   "material": "nylon",
+   "embellishments": [
+    "patch"
+   ],
+   "pattern": "monogram",
+   "closure": "zip-front",
+   "collar": null,
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "drawstring",
+    "hooded",
+    "flap-pocket"
+   ],
+   "finishing": [],
+   "category": "jackets",
+   "secondary_materials": []
+  }
+ },
+ {
+  "image": "JACKETS_WIND_BREAKER_001_375.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A dark navy windbreaker-style jacket with a full-length central zip front and an attached hood. The fabric is a lightweight, smooth nylon with a subtle, tonal GG monogram print. It features elasticated cuffs and hem for a snug fit, and the hood is equipped with adjustable drawstrings. The silhouette is relaxed and slightly oversized, with a cropped hem ending above the hip.",
+  "tags": {
+   "subcategory": "windbreaker",
+   "primary_color": "navy",
+   "material": "nylon",
+   "pattern": "monogram",
+   "closure": "zip-front",
+   "collar": "collarless",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "drawstring",
+    "hooded",
+    "welt-pocket"
+   ],
+   "finishing": [],
+   "category": "jackets",
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_WORK_JACKET_001_046.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A relaxed-fit, hip-length work jacket in a muted beige tone, featuring a contrasting tan shearling collar, two flap pockets with snap closures, and a central button-front closure. The garment is constructed from a sturdy canvas-like fabric with a subtle texture, and includes a small embroidered brand patch on the left chest pocket.",
+  "tags": {
+   "subcategory": "work jacket",
+   "primary_color": "beige",
+   "material": "cotton",
+   "secondary_materials": [],
+   "embellishments": [],
+   "pattern": null,
+   "closure": "snap-front",
+   "collar": "shirt-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "flap-pocket",
+    "patch-pocket"
+   ],
+   "finishing": [],
+   "category": "jackets",
+   "secondary_colors": [
+    "taupe"
+   ]
+  }
+ },
+ {
+  "image": "JACKETS_WORK_JACKET_001_050.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A structured, hip-length work jacket in a khaki-toned cotton twill, featuring a classic shirt collar, a single-breasted button closure with dark buttons, and four large patch pockets with flaps. The garment has a straight, tailored silhouette with a slightly cropped hem, and its fabric exhibits a subtle crinkled texture.",
+  "tags": {
+   "subcategory": "work jacket",
+   "primary_color": "khaki",
+   "material": "cotton",
+   "closure": "single-breasted",
+   "collar": "shirt-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "chest-pocket",
+    "patch-pocket"
+   ],
+   "finishing": [],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [],
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_WORK_JACKET_001_168.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A hip-length work jacket in tan canvas with a contrasting brown collar, featuring two large flap pockets on the chest and a central zip-front closure. The silhouette is straight-cut with a relaxed fit, and the garment is detailed with a small patch pocket on the left sleeve and visible stitching.",
+  "tags": {
+   "category": "jackets",
+   "subcategory": "work jacket",
+   "primary_color": "tan",
+   "material": "cotton",
+   "closure": "zip-front",
+   "collar": "shirt-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "flap-pocket"
+   ],
+   "finishing": [
+    "canvas"
+   ],
+   "pattern": null,
+   "secondary_colors": [
+    "brown"
+   ],
+   "secondary_materials": [],
+   "embellishments": []
+  }
+ },
+ {
+  "image": "JACKETS_WORK_JACKET_001_183.webp",
+  "category_config": "rtw-jackets",
+  "image_type": "product",
+  "description": "A brown waxed canvas field jacket with a contrasting dark brown corduroy collar and cuffs, featuring a button-front closure, two chest flap pockets, and a large kangaroo pocket at the front. The jacket has a rugged, utilitarian silhouette with visible stitching and a patch pocket on the left sleeve adorned with an American flag patch.",
+  "tags": {
+   "subcategory": "work jacket",
+   "primary_color": "tan",
+   "material": "cotton",
+   "embellishments": [
+    "patch"
+   ],
+   "closure": "single-breasted",
+   "collar": "shirt-collar",
+   "sleeve_length": "long-sleeve",
+   "model_details": [
+    "flap-pocket",
+    "welt-pocket"
+   ],
+   "finishing": [
+    "canvas"
+   ],
+   "category": "jackets",
+   "pattern": null,
+   "secondary_colors": [
+    "brown"
+   ],
+   "secondary_materials": []
+  }
+ }
+]
