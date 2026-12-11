@@ -5,6 +5,7 @@ Build (one drafts file per category_config, sorted by subcategory so similar ite
     python scripts/review_queue.py build --name mules \
         --subcategories "flat mule,heeled mule,mule sandal,flat sandal,heeled sandal,slider,slip on,other flat shoes"
     python scripts/review_queue.py build --name straps --attr model_details=ankle-strap,ankle-wrap
+    python scripts/review_queue.py build --name nocollar --attr collar=none   (none = empty label)
     python scripts/review_queue.py build --name disagree --predictions outputs/pred_v5/*.json \
         --compare subcategory,model_details
 
@@ -107,7 +108,9 @@ def build(a) -> int:
                 reasons.append(f"subcategory {tags.get('subcategory')!r}")
             for field, vals in attr_filters:
                 v = tags.get(field)
-                hit = set(v) & vals if isinstance(v, list) else ({v} & vals)
+                if v in (None, "", []):
+                    v = "none"  # --attr field=none also matches an empty label
+                hit =set(v) & vals if isinstance(v, list) else ({v} & vals)
                 if hit:
                     reasons.append(f"{field} {sorted(hit)}")
             if a.rules:
