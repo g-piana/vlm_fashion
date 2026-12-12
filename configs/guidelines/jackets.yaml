@@ -30,13 +30,12 @@ _decision_order: |-
   9. Ends at the hip, with bellows (cargo) pockets, a drawstring at the waist or hem, and buttoned or tab
      cuffs (not rib-knit) = field jacket.
   10. Thin, flat, unpadded shell (nylon or polyester type) with a full front opening = windbreaker.
-  11. Shirt-cut jacket with a shirt collar and a button or snap front: high-contrast check flannel = lumber;
-      solid canvas, twill or denim, usually with large patch pockets = work jacket.
+  11. Shirt-cut jacket with a shirt collar, closed with buttons, snaps or a zip: check flannel (buffalo check,
+      tartan, plaid, any colours) = lumber; solid canvas, twill or denim, usually with large patch pockets = work jacket.
   12. Otherwise = other jacket.
   Tagging notes for jackets: buttons, snaps and zips that close the jacket are closure (snaps are domes with
   no buttonhole = snap-front); standard cuff buttons get no tag; decorative-button only for ornamental
-  buttons beyond those (contrasting rows, oversized, on pocket flaps or epaulettes). collar stays empty when
-  the neck is only a hood or a rib-knit band. Tag every visible pocket type: a breast welt pocket is
+  buttons beyond those (contrasting rows, oversized, on pocket flaps or epaulettes).  Tag every visible pocket type: a breast welt pocket is
   chest-pocket + welt-pocket; a sewn-on pocket with a flap is flap-pocket only. Baffles of a down jacket are
   the subcategory: do not add quilted. A fur-trimmed hood or collar is the embellishment fur. Chenille letters
   or numbers are patch; metal studs and rivets are stud. Decorative zips on pockets, cuffs or shoulders get no
@@ -53,10 +52,9 @@ _decision_order: |-
   material empty only when none of these fits. canvas only for heavy fabric with a coarse visible weave;
   canvas and denim never together. coated only for a visibly glossy, rubbery or waxed surface, never for
   water resistance alone. A sheen alone is never a finishing: puffer and technical shells get material nylon and no finishing.
-  Collar: check lapels first, then fold-over collar, then stand height (short is mandarin, tall is high-neck), otherwise collarless; ignore the hood and fur trim.
-  Judge the collar as it appears. A stand or collar that is visible counts even if the jacket is unzipped; never imagine it closed. If no separate stand or collar is visible at all, use collarless.
+  Collar: always pick one value. Check lapels first, then fold-over collar, then stand height (short band = mandarin-collar, tall to the chin = high-neck), otherwise collarless; ignore fur trim. Judge the collar as it appears. A stand or collar that is visible counts even if the jacket is unzipped; never imagine it closed.
 
-anorak: "Pullover: the lower front is a closed panel, often with a kangaroo pocket or cargo pockets; a half zip or short placket at the top is normal (closure half-zip); usually a fixed hood and drawcords."
+anorak: "Pullover, usually hip-length: the front opens only from the neck to mid-chest (zip, snaps or buttons; closure half-zip) and the lower front is a closed panel, often with a kangaroo, cargo or chest flap pocket; usually a fixed hood and drawcords."
 baseball: "Rib-knit collar, cuffs and hem (often striped), snap-button front; often applied chenille or felt letters and numbers, and sleeves contrasting with the body."
 bomber: "Short jacket with rib-knit cuffs and hem band, zip or plain-button front, no applied letters or numbers, no bellows pockets and no waist drawcord; a hood is allowed."
 biker: "Short, fitted motorcycle jacket: asymmetric zip, or a centre zip with a strap-and-buckle stand collar; leather or waxed canvas, metal hardware."
@@ -65,7 +63,7 @@ bolero: "Extremely cropped jacket without lapels, ending above or at the waist: 
 down: "Puffy padded jacket with visible baffle quilting; any length. Padding without baffles is not down."
 field jacket: "Military-style hip-length jacket: bellows pockets (two or four), drawstring at waist or hem, buttoned or tab cuffs; hood optional."
 fur jacket: "Fur, faux fur or shearling pile over the entire garment, not only on the trim."
-lumber: "Heavy shirt-cut jacket in high-contrast check flannel (buffalo check, tartan), shirt collar, button front."
+lumber: "Shirt-cut jacket in check flannel (buffalo check, tartan, plaid, any colours), shirt collar; buttons, snaps or a zip; often a sherpa or quilted lining."
 parka: "Long jacket ending below the hip that opens fully from neck to hem, with a hood and a storm flap or covered zip; often a fur-trimmed hood and bellows pockets."
 windbreaker: "Light, flat, unpadded shell with a full front zip or buttons; no rib-knit hem band; hood optional."
 work jacket: "Straight shirt-cut work jacket in solid canvas, twill or denim, point collar, button or snap front, large patch pockets; includes trucker styles."

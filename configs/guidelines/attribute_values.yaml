@@ -152,7 +152,7 @@ closure:
   double-breasted: "Overlapping front with two parallel rows of buttons."
   snap-front: "Full front opening closed with snap buttons."
   zip-front: "Zip running the whole front, from the neck down to the hem (an off-centre zip also gets asymmetric)."
-  half-zip: "Zip from the neck that stops at the chest; below it the front is closed."
+  half-zip: "Partial front opening from the neck that stops at mid-chest, closed with a zip, snaps or buttons; below it the front is closed."
   none: "No front fastening at all: a plain pullover, or an open front with nothing to close."
   
 
@@ -174,10 +174,9 @@ collar:
   peak-lapel: "Lapel whose tip points up towards the shoulder."
   shawl-collar: "Rounded, continuous lapel with no notch."
   shirt-collar: "Collar that folds over and lies flat, with a visible fold line and points or rounded tips; no lapels. A hood, a stand band or a funnel neck is not a shirt collar.Includes military-style collars (M-65, field) even when worn standing up. Ignore liners, rib-knit inner collars and a stowed hood."
-  mandarin-collar: "Short band standing up at the base of the neck, not folded over; includes rib-knit bomber and baseball bands.Includes stand bands that taper down into an open front edge.Only a separate band or stand with its own seam or edge counts. The lower part of a hood, or a zip running up into a hood, is not a collar.On jackets without a hood."
-  high-neck: "Tall stand or funnel rising to cover most of the neck, up to the chin; includes turtle and puffer necks.Only a separate band or stand with its own seam or edge counts. The lower part of a hood, or a zip running up into a hood, is not a collar.Any separate stand under a hood counts."
-  collarless: "No lapels, fold-over collar or stand: a plain neckline, or only a hood. A hood is never a collar.A hood that rises directly from the neckline, with no separate stand under it, is collarless."
-
+  mandarin-collar: "Short band standing up around the base of the neck, not folded over; includes rib-knit bomber and baseball bands, and stands that taper into an open front edge."
+  high-neck: "Tall stand or funnel rising to the chin; includes turtle and puffer necks, and a funnel neck that continues up into a hood."
+  collarless: "Nothing stands up at the neckline: a plain round or V neckline, or a hood sitting directly on the shoulders."
 
 sleeve_length:
   # --- jackets (2026-12-03) ---
