@@ -10,7 +10,12 @@ shoes_bags:
   taxonomy_fingerprint: "17d87825c47e"
   scores: {subcategory_acc: 0.832, macro_f1: 0.811, shoes_acc: "~0.90", bags_acc: "~0.78"}
 rtw:
-  configs: ["rtw-*"]                 # genderless per-category configs (configs/genderless_configs.yaml)
-  version: null
+  configs: ["rtw-*"]
+  version: v2_ep3
+  path: models/qwen3vl_rtw_v2/checkpoint-84
+  report: outputs/reports/rtw2_qwen3vl_rtw_v2_checkpoint-84.json
+  git_tag: rtw-v1
   manifest: configs/dataset_manifest_rtw.yaml
   model_config: configs/model_rtw.yaml
+  taxonomy_fingerprint: "5703c3577d2d"
+  scores: {subcategory_acc: 0.923, macro_f1: 0.922, collar: 0.827, closure: 0.923, jackets_only: true}

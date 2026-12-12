@@ -106,16 +106,17 @@ model_details:
   hooded: "Attached hood, fixed or detachable."
   epaulette: "Strap on the shoulder fastened with a button."
   contrast-stitching: "Visible stitching in a colour contrasting with the fabric."
-  storm-flap: "Fabric flap covering the front zip, closed with buttons or snaps."
-  cargo-pocket: "Large bellowed patch pocket with a flap, on the chest, hip, thigh or sleeve."
   chest-pocket: "Small pocket on the chest; can go with any other pocket type."
-  flap-pocket: "Flat pocket covered by a flap (not bellowed). Large bellowed pockets are cargo pockets"
-  kangaroo-pocket: "Single front pouch pocket open on both sides."
-  patch-pocket: "Flat pocket sewn on the outside with no flap."
+  kangaroo-pocket: "One large pouch pocket centred on the front, on the chest or belly, open at the sides, at the top under a flap, or both; tag kangaroo-pocket only, not patch or flap."
   rib-knit-trim: "Knitted, visibly ribbed band at the collar, cuffs or hem, usually a different texture from the body (bomber, baseball). Cuffs or hems gathered with elastic in the body fabric are not rib-knit-trim."
   drawstring: "Visible cord with ends or toggles that gathers the waist, hem or hood."
   welt-pocket: "Slit pocket finished with a narrow welt, including slanted hand pockets and zipped slit pockets."
-  
+  cargo-pocket: "Large pocket that sticks out, with bellows (pleated sides) and a flap; tag cargo-pocket only, not patch or flap."
+  flap-pocket: "Any pocket with a flap over its opening, sewn-on or slit; combine with patch-pocket or welt-pocket."
+  patch-pocket: "Pocket sewn on the outside with its outline visible, with or without a flap."
+  storm-flap: "Vertical fabric strip running down the front opening, fastened with snaps, buttons or velcro; the zip underneath may be fully hidden."
+
+
 toe_shape:
   apron-toe: Seam or panel across the vamp forming a raised apron over the toe (moccasin-style).
 

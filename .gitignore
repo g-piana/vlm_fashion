@@ -28,3 +28,6 @@ test_*.png
 *.bak*
 *:Zone.Identifier
 _old/
+
+# derived training data, rebuilt by prepare_dataset
+*.parquet

@@ -143,8 +143,7 @@
    "primary_color": "blue",
    "material": "cotton",
    "embellishments": [
-    "patch",
-    "trim"
+    "patch"
    ],
    "closure": "snap-front",
    "collar": "shirt-collar",
@@ -175,8 +174,7 @@
    ],
    "material": "cotton",
    "embellishments": [
-    "patch",
-    "trim"
+    "patch"
    ],
    "closure": "snap-front",
    "collar": "mandarin-collar",
@@ -207,8 +205,7 @@
     "faux-leather"
    ],
    "embellishments": [
-    "patch",
-    "trim"
+    "patch"
    ],
    "pattern": null,
    "closure": "snap-front",
@@ -345,7 +342,8 @@
    "sleeve_length": "long-sleeve",
    "model_details": [
     "two-button",
-    "flap-pocket"
+    "flap-pocket",
+    "welt-pocket"
    ],
    "finishing": [
     "jacquard"
@@ -617,7 +615,8 @@
    "sleeve_length": "long-sleeve",
    "model_details": [
     "rib-knit-trim",
-    "flap-pocket"
+    "flap-pocket",
+    "welt-pocket"
    ],
    "embellishments": [
     "patch"
@@ -669,6 +668,7 @@
    "collar": "mandarin-collar",
    "sleeve_length": "long-sleeve",
    "model_details": [
+    "chest-pocket",
     "patch-pocket",
     "welt-pocket"
    ],
@@ -753,8 +753,8 @@
     "epaulette",
     "storm-flap",
     "cargo-pocket",
-    "chest-pocket",
-    "flap-pocket"
+    "flap-pocket",
+    "welt-pocket"
    ],
    "category": "jackets",
    "pattern": null,
@@ -779,7 +779,6 @@
     "drawstring",
     "storm-flap",
     "cargo-pocket",
-    "chest-pocket",
     "flap-pocket"
    ],
    "finishing": [
@@ -810,8 +809,9 @@
     "drawstring",
     "epaulette",
     "storm-flap",
-    "chest-pocket",
-    "flap-pocket"
+    "cargo-pocket",
+    "flap-pocket",
+    "welt-pocket"
    ],
    "finishing": [
     "canvas"
@@ -840,8 +840,8 @@
    "sleeve_length": "long-sleeve",
    "model_details": [
     "storm-flap",
-    "chest-pocket",
-    "flap-pocket"
+    "flap-pocket",
+    "patch-pocket"
    ],
    "category": "jackets",
    "pattern": null,
@@ -960,7 +960,6 @@
    "sleeve_length": "long-sleeve",
    "model_details": [
     "storm-flap",
-    "chest-pocket",
     "flap-pocket",
     "welt-pocket"
    ],
@@ -989,7 +988,8 @@
    "sleeve_length": "long-sleeve",
    "model_details": [
     "chest-pocket",
-    "flap-pocket"
+    "flap-pocket",
+    "patch-pocket"
    ],
    "finishing": [],
    "category": "jackets",
@@ -1014,6 +1014,7 @@
    "model_details": [
     "chest-pocket",
     "flap-pocket",
+    "patch-pocket",
     "welt-pocket"
    ],
    "finishing": [],
@@ -1040,7 +1041,8 @@
    "sleeve_length": "long-sleeve",
    "model_details": [
     "chest-pocket",
-    "flap-pocket"
+    "flap-pocket",
+    "patch-pocket"
    ],
    "category": "jackets",
    "pattern": "checks",
@@ -1065,7 +1067,6 @@
    "model_details": [
     "drawstring",
     "hooded",
-    "chest-pocket",
     "welt-pocket"
    ],
    "category": "jackets",
@@ -1091,7 +1092,6 @@
    "model_details": [
     "drawstring",
     "hooded",
-    "chest-pocket",
     "welt-pocket"
    ],
    "category": "jackets",
@@ -1118,7 +1118,6 @@
     "drawstring",
     "hooded",
     "storm-flap",
-    "cargo-pocket",
     "flap-pocket",
     "patch-pocket"
    ],
@@ -1179,7 +1178,8 @@
    "sleeve_length": "long-sleeve",
    "model_details": [
     "hooded",
-    "flap-pocket"
+    "flap-pocket",
+    "patch-pocket"
    ],
    "finishing": [],
    "category": "jackets",
@@ -1242,7 +1242,8 @@
    "model_details": [
     "drawstring",
     "hooded",
-    "flap-pocket"
+    "flap-pocket",
+    "patch-pocket"
    ],
    "finishing": [],
    "category": "jackets",
@@ -1290,6 +1291,7 @@
    "collar": "shirt-collar",
    "sleeve_length": "long-sleeve",
    "model_details": [
+    "chest-pocket",
     "flap-pocket",
     "patch-pocket"
    ],
@@ -1338,7 +1340,8 @@
    "collar": "shirt-collar",
    "sleeve_length": "long-sleeve",
    "model_details": [
-    "flap-pocket"
+    "flap-pocket",
+    "patch-pocket"
    ],
    "finishing": [
     "canvas"
